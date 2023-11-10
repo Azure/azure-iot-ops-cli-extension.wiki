@@ -9,6 +9,10 @@
 
 ❗ Please uninstall the private preview `az edge` extension with `az extension remove --name azure-edge` if you have it installed.
 
+🌟 **NEW** the IoT Ops CLI is now part of the Azure CLI extension index. Installation is as simple as `az extension add --name azure-iot-ops`. The prior aka.ms link instructions will be phased out in the following weeks.
+
+***
+
 The current IoT Ops CLI is available via https://aka.ms/aziotopscli-latest.
 
 You can download the `.whl` and install against your local copy, or use one of these fast install examples:
