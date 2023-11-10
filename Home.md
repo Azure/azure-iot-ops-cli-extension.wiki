@@ -1,1 +1,1 @@
-Welcome to the azure-edge-cli-extension wiki!
+Welcome to the Azure IoT Operations CLI Wiki!
