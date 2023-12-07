@@ -169,7 +169,7 @@ az iot ops check
 Checks `dataprocessor` health and configuration.
 
 ```
-az iot ops check --svc dataprocessor --detail-level 1.
+az iot ops check --svc dataprocessor --detail-level 1
 ```
 
 Same as prior example, except constraining results to the `pipeline` resource.
