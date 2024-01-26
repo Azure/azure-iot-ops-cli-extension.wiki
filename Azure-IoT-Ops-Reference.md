@@ -1,6 +1,6 @@
 # Pre-requisites
 
-* Azure CLI `2.42.0` or [higher](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli).
+* Azure CLI `2.46.0` or [higher](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli).
   - Azure DevOps and GitHub Workflow runner images will come with [near] latest AZ CLI versions baked in.
 * An Azure Arc-enabled k8s cluster.
   - Here is an [example script](https://github.com/Azure/azure-edge-cli-extension/wiki/Codespace-K3s-setup-with-K3d) setting up a cluster using K3d.
@@ -9,29 +9,33 @@
 
 ❗ Please uninstall the private preview `az edge` extension with `az extension remove --name azure-edge` if you have it installed.
 
-🌟 **NEW** the IoT Ops CLI is now part of the Azure CLI extension index. Installation is as simple as:
+🌟 The IoT Ops CLI is part of the Azure CLI extension index. Installation of the latest extension is as simple as:
 
 ```
 az extension add --name azure-iot-ops
 ```
 
-The prior aka.ms link instructions will be phased out in the following weeks.
+You are able to pin the version of the IoT Ops extension to install via `--version` option.
 
-***
-
-The current IoT Ops CLI is available via https://aka.ms/aziotopscli-latest.
-
-You can download the `.whl` and install against your local copy, or use one of these fast install examples:
-
-bash
-```bash
-az extension add --source $(curl -w "%{url_effective}\n" -I -L -s -S https://aka.ms/aziotopscli-latest -o /dev/null) -y
+```
+az extension add --name azure-iot-ops --version 0.2.0b4
 ```
 
-pwsh
-```pwsh
-az extension add --source ([System.Net.HttpWebRequest]::Create('https://aka.ms/aziotopscli-latest').GetResponse().ResponseUri.AbsoluteUri) -y
+To see what IoT Ops versions are available and if there is an upgrade available for your CLI version use
+
 ```
+az extension list-versions --name azure-iot-ops
+```
+
+# Updating
+
+Currently `az cli` supports updating to the _latest_ version of the extension via
+
+```
+az extension update --name azure-iot-ops
+```
+
+To update to a version that is not _latest_, you must uninstall the current version via `az extension remove --name azure-iot-ops` then use the install variant with `--version` indicated earlier.
 
 # Login
 
