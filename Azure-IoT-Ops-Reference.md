@@ -12,7 +12,7 @@
 🌟 The IoT Ops CLI is part of the Azure CLI extension index. Installation of the latest version is as simple as:
 
 ```
-az extension add --name azure-iot-ops
+az extension add --upgrade --name azure-iot-ops
 ```
 
 You are able to pin the version of the IoT Ops extension to install via `--version` option.
