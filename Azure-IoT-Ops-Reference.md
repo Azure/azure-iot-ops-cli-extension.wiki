@@ -18,7 +18,7 @@ az extension add --upgrade --name azure-iot-ops
 You are able to pin the version of the IoT Ops extension to install via `--version` option.
 
 ```
-az extension add --name azure-iot-ops --version 0.2.0b4
+az extension add --upgrade --name azure-iot-ops --version 0.2.0b4
 ```
 
 To see what IoT Ops versions are available and if there is an upgrade available for your CLI version use
@@ -26,16 +26,6 @@ To see what IoT Ops versions are available and if there is an upgrade available 
 ```
 az extension list-versions --name azure-iot-ops
 ```
-
-# Updating
-
-Currently `az cli` supports updating to the _latest_ version of the extension via
-
-```
-az extension update --name azure-iot-ops
-```
-
-To update to a version that is not _latest_, you must uninstall the current version via `az extension remove --name azure-iot-ops` then use the install variant with `--version` indicated earlier.
 
 # Login
 
