@@ -211,6 +211,12 @@ Specifying a custom log age in seconds.
 az iot ops support create-bundle --ops-service mq --log-age 3600
 ```
 
+Include mq traces in the support bundle. This is an alias for stats trace fetch capability.
+
+```
+az iot ops support create-bundle --ops-service mq --mq-traces
+```
+
 ## az iot ops mq stats
 
 Integrates with dmqtt diagnostics service. This command supports the dual purpose of fetching Prometheus metrics as well otel traces via protobuf API.
