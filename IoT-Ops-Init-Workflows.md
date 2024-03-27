@@ -27,5 +27,9 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 
 ## TLS
 
-- Configure cluster for AIO TLS with user provided CA & private key or generate a test-only CA and private key using secp256r1. 
+- Configure cluster for AIO TLS with user provided CA & private key or generate a test-only CA and private key using secp256r1.
+
+## Deployment
+
+- Deploy the Azure IoT Operations version compatible with the CLI.
 
