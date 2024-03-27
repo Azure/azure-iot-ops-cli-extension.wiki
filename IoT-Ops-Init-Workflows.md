@@ -3,10 +3,15 @@
 The `init` command has a number of workflows to accelerate the deployment of Azure IoT Operations. While all workflows run by default, the command is designed for flexibility allowing the user to pick and choose which workflows to run.
 
 
-## Pre-Flight Checks
+## General
+
+> When cloud side operations are selected.
 
 - Verify the CLI client can talk to ARM and MS Graph endpoints. If not indicate proxy configuration that works with CLI.
-- Verify the connected cluster existence and fetch cluster location for later use.
+- Verify the connected cluster existence and fetch cluster location for later use. 
+
+## Pre-Flight Checks
+
 - Determine if the Key Vault CSI driver needs to be installed.
 - Ensure IoT Operations specific Resource Providers are registered, register them if not.
 - Block re-deployment to a cluster that is already running Azure IoT Operations.
