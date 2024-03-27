@@ -1,6 +1,7 @@
 # Init Workflows
 
-The `init` command has a number of workflows to accelerate the deployment of Azure IoT Operations
+The `init` command has a number of workflows to accelerate the deployment of Azure IoT Operations. While all workflows run by default, the command is designed for flexibility allowing the user to pick and choose which workflows to run.
+
 
 ## Pre-Flight Checks
 
