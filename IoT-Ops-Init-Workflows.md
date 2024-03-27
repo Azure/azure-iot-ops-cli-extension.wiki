@@ -15,3 +15,16 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 - Execute what-if deployment with built-in template.
 
 
+## CSI Driver
+
+- Validate key vault permission model
+- Automatically setup suitable service principal OR use an existing one.
+- Configure key vault access policy if needed.
+- Ensure default SPC secret, creating one if needed.
+- Provision the CSI driver to the target cluster.
+- Configure the cluster with service principal KPIs to work with the CSI driver.
+
+## TLS
+
+- Configure cluster for AIO TLS with user provided CA & private key or generate a test-only CA and private key using secp256r1. 
+
