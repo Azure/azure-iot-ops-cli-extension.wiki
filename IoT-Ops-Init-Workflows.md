@@ -16,6 +16,7 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 - Ensure IoT Operations specific Resource Providers are registered, register them if not.
 - Ensure the cluster as routed via kubeconfig matches the cloud target.
 - Block re-deployment to a cluster that is already running Azure IoT Operations.
+- Ensure the namespace AIO is being deployed to is not already associated to a different custom location than what `init` will deploy.
 - If resource sync rules are enabled (default), determine if principal has role assignment write permission against target resource group.
   - Todo, consider conditional role assignment policy.
 - Verify required feature custom locations is enabled.
@@ -39,5 +40,6 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 
 ## Deployment
 
+- Ensure CLI parameters used for deploying are compliant with corresponding resource rules.
 - Deploy the Azure IoT Operations version compatible with the CLI.
 
