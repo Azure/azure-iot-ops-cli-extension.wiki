@@ -40,6 +40,6 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 
 ## Deployment
 
-- Ensure CLI parameters used for deploying are compliant with corresponding resource rules.
+- Ensure CLI parameter inputs used for deployment are compliant with corresponding resource provider rules.
 - Deploy the Azure IoT Operations version compatible with the CLI.
 
