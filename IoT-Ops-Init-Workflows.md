@@ -14,6 +14,7 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 
 - Determine if the Key Vault CSI driver needs to be installed.
 - Ensure IoT Operations specific Resource Providers are registered, register them if not.
+- Ensure the cluster as routed via kubeconfig matches the cloud target.
 - Block re-deployment to a cluster that is already running Azure IoT Operations.
 - If resource sync rules are enabled (default), determine if principal has role assignment write permission against target resource group.
   - Todo, consider conditional role assignment policy.
@@ -27,6 +28,8 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 - Automatically setup suitable service principal OR use an existing one.
 - Configure key vault access policy if needed.
 - Ensure default SPC secret, creating one if needed.
+- Login as service principal and fetch default SPC secret.
+  - Ensures Service Principal KPIs and Key Vault access policy are configured correctly.
 - Provision the CSI driver to the target cluster.
 - Configure the cluster with service principal KPIs to work with the CSI driver.
 
