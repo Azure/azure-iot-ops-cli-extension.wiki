@@ -32,6 +32,7 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 - Login as service principal and fetch default SPC secret.
   - Ensures Service Principal KPIs and Key Vault access policy are configured correctly.
 - Provision the CSI driver to the target cluster.
+  - Allow custom user provided configs.
 - Configure the cluster with service principal KPIs to work with the CSI driver.
 
 ## TLS
