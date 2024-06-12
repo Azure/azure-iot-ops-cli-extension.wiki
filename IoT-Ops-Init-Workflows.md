@@ -48,9 +48,11 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
   - Convert underscore "_" to dash "-" in the _default_ names of data processor instance and orchestrator target which are derived from cluster name.
   - Lowercase cluster namespace input.
   - What-If deployment.
-- Options to control what gets deployed. Examples:
+- Options to control deployment flow. Examples:
   - `--disable-rsync-rules` to skip deployment of resource sync rules.
   - All `init` workflows can be disabled as necessary.
+  - `--no-block` to return immediately after template deployment, such that other work can be done in parallel.
+  - User can assert latest CLI/IoT Ops version being used for deployment with `--ensure-latest`,
 - Add random 5 char segment to the _default_ custom location name to prevent caching issue.
 - Deploy the Azure IoT Operations version compatible with the CLI.
 
