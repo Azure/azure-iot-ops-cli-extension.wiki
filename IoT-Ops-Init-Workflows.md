@@ -54,6 +54,5 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
   - All `init` workflows can be disabled as necessary.
   - `--no-block` to return immediately after template deployment, such that other work can be done in parallel.
   - User can assert latest CLI/IoT Ops version being used for deployment with `--ensure-latest`.
-- Add random 5 char segment to the _default_ custom location name to prevent caching issue.
 - Deploy the Azure IoT Operations version compatible with the CLI.
 
