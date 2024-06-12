@@ -40,10 +40,14 @@ The `init` command has a number of workflows to accelerate the deployment of Azu
 
 ## Deployment
 
+- Simplify necessary user input
+  - Use sensible defaults for optional parameters.
+  - Fetch target connected cluster location and by default use for cluster location dependent resources (RPSaaS).
+  - If `--simulate-plc` is used and no value is provided for `--opcua-discovery-url`, `--opcua-discovery-url` is assigned the value `opc.tcp://opcplc-000000.{cluster_namespace}:50000`.
 - Ensure CLI parameter inputs used for deployment are compliant with corresponding resource provider rules.
-  - Convert underscore "_" to dash "-" in the _default_ names of data processor instance and orchestrator target.
+  - Convert underscore "_" to dash "-" in the _default_ names of data processor instance and orchestrator target which are derived from cluster name.
+  - Lowercase cluster namespace input.
   - What-If deployment.
-- If `--simulate-plc` is used and no value is provided for `--opcua-discovery-url`, `--opcua-discovery-url` is assigned the value `opc.tcp://opcplc-000000.{cluster_namespace}:50000`.
-- Random 5 char segment added to the _default_ custom location name to prevent caching issues.
+- Add random 5 char segment to the _default_ custom location name to prevent cache invalidation issues.
 - Deploy the Azure IoT Operations version compatible with the CLI.
 
