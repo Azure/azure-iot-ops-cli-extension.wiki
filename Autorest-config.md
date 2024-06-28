@@ -1,4 +1,8 @@
-```yaml'
+```bash
+autorest --use=@autorest/python@6.5.0 --use=@autorest/modelerfour@4.27.0
+```
+
+```yaml
 input-file: X
 package-name: azure-iot-operations
 license-header: MICROSOFT_MIT_NO_VERSION
