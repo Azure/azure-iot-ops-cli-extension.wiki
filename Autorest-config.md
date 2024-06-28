@@ -1,3 +1,7 @@
+```
+@autorest/core == 3.10.2
+```
+
 ```bash
 autorest --use=@autorest/python@6.5.0 --use=@autorest/modelerfour@4.27.0
 ```
