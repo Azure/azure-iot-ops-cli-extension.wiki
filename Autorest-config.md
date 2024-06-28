@@ -1,9 +1,9 @@
-```
-@autorest/core == 3.10.2
+```bash
+npm install autorest@3.7.1
 ```
 
 ```bash
-autorest --use=@autorest/python@6.5.0 --use=@autorest/modelerfour@4.27.0
+autorest --use=@autorest/python@6.5.0 --use=@autorest/modelerfour@4.27.0 --use=@autorest/core@3.10.2
 ```
 
 ```yaml
