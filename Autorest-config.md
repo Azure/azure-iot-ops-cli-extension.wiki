@@ -9,6 +9,7 @@ autorest --use=@autorest/python@6.5.0 --use=@autorest/modelerfour@4.27.0 --use=@
 ```yaml
 input-file: X
 package-name: azure-iot-operations
+namespace: aziotops.mgmt
 license-header: MICROSOFT_MIT_NO_VERSION
 azure-arm: true
 add-credential: true
