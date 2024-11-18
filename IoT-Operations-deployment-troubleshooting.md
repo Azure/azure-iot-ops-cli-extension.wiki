@@ -1,3 +1,4 @@
+# ARM based errors
 
 ## UnauthorizedNamespaceError
 
@@ -27,4 +28,18 @@ To resolve, either elevate principal permissions, or don't deploy resource sync 
 
 > Message: The extension operation failed with the following error:  Failed to resolve the extension version from the given values. InnerError:[ '{0}' ]. Please refer https://aka.ms/k8s-extension-type-versions to find the correct version for your installation, For general troubleshooting visit: https://aka.ms/k8s-extensions-TSG.
 
-This error is typically triggered when the subscription you are deploying to is not enabled for the particular extension version and release train combination. The target subscription must be allowlisted, or different extension version(s) should be used.   
+This error is typically triggered when the subscription you are deploying to is not enabled for the particular extension version and release train combination. The target subscription must be allowlisted, or different extension version(s) should be used.
+
+# Cluster side errors
+
+## MountVolume.SetUp failed for volume "trust-bundle"
+
+Pod events show 
+
+```
+MountVolume.SetUp failed for volume "trust-bundle" : configmap "X-trust-bundle" not found.
+```
+
+This typically happens when user trust configuration is used over system trust. To resolve, please ensure the expected trust bundle is available in the same configuration passed into `az iot ops create --trust-settings`. The following trust setting key value pairs are supported `configMapName=<CONFIGMAP_NAME> configMapKey=<CONFIGMAP_KEY_WITH_PUBLICKEY_VALUE> issuerKind=<CLUSTERISSUER_OR_ISSUER> issuerName=<ISSUER_NAME>`.
+
+See the [following](https://learn.microsoft.com/en-us/azure/iot-operations/secure-iot-ops/concept-default-root-ca#bring-your-own-issuer) for more details.
