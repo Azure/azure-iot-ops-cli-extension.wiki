@@ -22,3 +22,9 @@ To resolve, delete any provisioned resources associated with prior deployment(s)
 Deployment of resource sync rules require the logged-in principal to have the `Microsoft.Authorization/roleAssignments/write` permission against the **resource group** that resources are being deployed to. This is a necessary security constraint as edge to cloud resource hydration will create new resources in the target resource group.
 
 To resolve, either elevate principal permissions, or don't deploy resource sync rules. Current AIO CLI has an opt-in mechanism to deploy resource sync rules via `--enable-rsync`. Simply omit this flag. Legacy AIO CLIs had an opt-out mechanism via --disable-rsync-rules.
+
+## ExtensionOperationFailed
+
+> Message: The extension operation failed with the following error:  Failed to resolve the extension version from the given values. InnerError:[ '{0}' ]. Please refer https://aka.ms/k8s-extension-type-versions to find the correct version for your installation, For general troubleshooting visit: https://aka.ms/k8s-extensions-TSG.
+
+This error is typically triggered when the subscription you are deploying to is not enabled for the particular extension version and release train combination. The target subscription must be allowlisted, or different extension version(s) should be used.   
