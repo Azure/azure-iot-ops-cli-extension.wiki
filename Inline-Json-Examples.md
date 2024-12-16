@@ -71,4 +71,5 @@ For **bash**, the JSON input would look like:
 
 For more examples and tips, please click [here](https://aka.ms/cli-quoting-tips).
 
-If all fails and there is an option for file input, please use the file input.
+
+_If all fails and there is an option for file input, please use the file input._
