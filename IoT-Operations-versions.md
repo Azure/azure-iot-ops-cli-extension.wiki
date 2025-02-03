@@ -1,4 +1,4 @@
-The following table enumerates the default versions of AIO deployed by AIO CLI extension versions.
+The following table enumerates the default versions of AIO deployed by AIO CLI extension versions (via `init` and `create` commands).
 
 | CLI extension version | IoT Ops moniker | IoT Ops version [train] | Platform version [train] | Open Service Mesh version [train] | Secret Store version [train] | Container Storage version [train] |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
