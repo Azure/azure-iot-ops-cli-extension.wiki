@@ -187,6 +187,23 @@ For supported service API versions, that can be identified via `--help`, the fol
 `mq` specific
 - Raw prometheus endpoint metrics output.
 
+As of the current azure-iot-ops extension version (1.2.0), the resources under the following services have been captured:
+
+- AIO Operator(Meta)
+- Akri
+- Arc agents
+- Arc container storage
+- Azure monitor
+- Billing
+- Cert Manager
+- Dataflow
+- Device Registry
+- Mqtt Broker
+- OPC UA Broker
+- Open service Mesh
+- Schema Registry
+- Secret Store
+
 ***
 
 ### create-bundle examples
