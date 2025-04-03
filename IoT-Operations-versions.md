@@ -61,6 +61,7 @@ az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 | Arc Extension | Version | Train |
 | --- | --- | --- |
 | `Container Storage` | `2.2.4` | `stable` |
+| `Open Service Mesh` | `1.2.10` | `stable` |
 | `Platform` | `0.7.11` | `preview` |
 | `Secret Store` | `0.7.5` | `preview` |
 
