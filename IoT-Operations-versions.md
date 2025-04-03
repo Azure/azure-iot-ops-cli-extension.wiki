@@ -89,13 +89,13 @@ The following content separated by release moniker enumerates tooling, arc exten
 | `Secret Store` | `0.6.7` | `preview` |
 
 
-## `2501`
+## `2411`
 
 **CLI**
 
 | Version |
 | --- |
-| `1.1.0` | 
+| `1.0.0` | 
 
 **Core**
 
