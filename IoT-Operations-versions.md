@@ -2,7 +2,7 @@
 
 The following content separated by release moniker enumerates tooling, arc extensions, and components that encompass each version of IoT Operations.
 
-Any IoT Operations version listed can be deployed by installing the respective CLI version
+Any IoT Operations version listed can be deployed by installing the CLI for the desired moniker.
 ```bash
 # Not including --version gets latest
 az extension add --upgrade --name azure-iot-ops [--version x.y.z]
