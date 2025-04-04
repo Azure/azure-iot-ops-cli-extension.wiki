@@ -1,13 +1,13 @@
 Use the following command to create resource sync rules against existing instances prior to us supporting it in our first-class tooling.
  
-Replace {{ identifier }} with the respective value (sub-Id, RG name, CL name, desired RSR name etc).
+Replace `{{ placeholder }}` with the respective value (sub Id, RG name, CL name, desired RSR name etc).
  
 ```bash
 az rest --url /subscriptions/{{subscription}}/resourceGroups/{{resourceGroup}}/providers/Microsoft.ExtendedLocation/customLocations/{{customLocation}}/resourceSyncRules/{{resourceSyncRuleName}}?api-version=2021-08-31-preview --method PUT --body "@rsr_body.json"
 ```
 
 
-For the --body value, the syntax is “@/path/to/file.json” containing the following content , again replace {{ identifier }} with the proper value:
+For the `--body` value, the syntax is `@/path/to/file.json` containing the following content, again replace `{{ placeholder }}` with the proper value:
 
 
 Device Registry rule
