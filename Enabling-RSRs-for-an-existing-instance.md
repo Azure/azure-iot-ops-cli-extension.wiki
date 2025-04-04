@@ -3,15 +3,15 @@ Use the following command to create resource sync rules against existing instanc
 Replace {{ identifier }} with the respective value (sub-Id, RG name, CL name, desired RSR name etc).
  
 ```bash
-az rest --url /subscriptions/{{subscription}}/resourceGroups/{{resourceGroup}}/providers/Microsoft.ExtendedLocation/customLocations/{{customLocation}}/resourceSyncRules/{{resourceSyncRule}}?api-version=2021-08-31-preview --method PUT --body "@rsr_body.json"
+az rest --url /subscriptions/{{subscription}}/resourceGroups/{{resourceGroup}}/providers/Microsoft.ExtendedLocation/customLocations/{{customLocation}}/resourceSyncRules/{{resourceSyncRuleName}}?api-version=2021-08-31-preview --method PUT --body "@rsr_body.json"
 ```
 
 
 For the --body value, the syntax is “@/path/to/file.json” containing the following content , again replace {{ identifier }} with the proper value:
 
 
-This is for ADR
-
+Device Registry rule
+```json
 {
     "location": "{{custom location region}}",
     "properties": {
@@ -24,10 +24,11 @@ This is for ADR
         }
     }
 }
+```
  
  
-This is for instance
- 
+Instance rule
+```json
 {
     "location": "{{custom location region}}",
     "properties": {
@@ -40,3 +41,4 @@ This is for instance
         }
     }
 }
+```
