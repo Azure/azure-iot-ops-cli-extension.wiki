@@ -49,7 +49,7 @@ related resources.
 
 - Automatic identity federation is currently supported with `--to-cluster-id` option only.
 - Resource sync rules are not captured.
-- While the required role assignment between the AIO system managed identity and target schema registry is handled by clone, any other role assignments are not covered.
+- While the required role assignment between the AIO system managed identity and target schema registry is handled by clone, any other system managed identity role assignments are not covered.
 
 ## Roadmap
 
