@@ -14,11 +14,13 @@ Clone is _currently_ compatible with the following IoT Operations instance versi
 
 ## How to use
 
-Ensure you have a clone capable Azure IoT Operations CLI installed. Then follow one or more examples listed in the examples section.
+- Ensure you have a clone capable Azure IoT Operations CLI installed.
+- Append `--help` to the command to enumerate all parameters and options.
+- Follow one or more examples listed in the examples section.
 
 ## Examples
 
-1. Clone an instance and replicate it to a target arc-connected cluster.
+1. Clone an instance and replicate to a target arc-connected cluster.
 
 ```bash
 az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID
@@ -35,6 +37,21 @@ az iot ops clone -n myinstance -g myresourcegroup --to-dir .
 ```bash
 az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID --to-dir .
 ```
+
+4. Clone an instance and replicate to a target arc-connected cluster with `--mode linked`.
+
+```bash
+az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID --mode linked
+```
+
+This option offers the highest degree of scale when cloning an instance containing a significant number of asset
+related resources.
+
+## Limitations
+
+- Automatic identity federation is currently supported with `--to-cluster-id` option only.
+- Resource sync rules are not captured.
+
 
 ## Roadmap
 
