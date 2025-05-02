@@ -1,6 +1,4 @@
-# Clone
-
-<img src="https://github.com/user-attachments/assets/8604ff5a-f3b5-467f-83a9-1314f1ea7281" width=50% height=50%>
+<img src="https://github.com/user-attachments/assets/8a9d58c9-5543-458c-a260-4a81d92f4bb0" width=50% height=50%>
 
 ## Premise
 
