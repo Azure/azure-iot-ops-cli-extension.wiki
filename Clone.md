@@ -50,6 +50,7 @@ related resources.
 - Automatic identity federation is currently supported with `--to-cluster-id` option only.
 - Resource sync rules are not captured.
 - While the required role assignment between the AIO system managed identity and target schema registry is handled by clone, any other system managed identity role assignments are not covered.
+- Clone is a cloud-side operation. The cluster is not directly interacted with. Cluster secrets are synced from cloud via secure settings, which encompass secret provider classes and secret sync cloud resources. If the model cluster has user created elements such as configmaps that are referenced in the model AIO solution, those elements need to be re-applied against the target cluster.
 
 ## Roadmap
 
