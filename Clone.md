@@ -45,11 +45,10 @@ az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOU
 ^-- This option offers the highest degree of scale when cloning an instance containing a significant number of asset
 related resources.
 
-## Limitations
+## Constraints
 
 - Automatic identity federation is currently supported with `--to-cluster-id` option only.
 - Resource sync rules are not captured.
-
 
 ## Roadmap
 
