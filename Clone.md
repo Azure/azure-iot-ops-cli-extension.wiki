@@ -1,8 +1,10 @@
 # Clone
 
+<img src="https://github.com/user-attachments/assets/8604ff5a-f3b5-467f-83a9-1314f1ea7281" width=50% height=50%>
+
 ## Premise
 
-Clone analyzes an instance then reproduces it in an infrastructure-as-code manner via ARM templates. The output of clone may be applied directly to another arc connected cluster, and/or saved locally to use at another time (potentially with modification).
+Clone analyzes an Azure IoT Operations instance then reproduces it in an infrastructure-as-code manner via ARM templates. The output of clone may be applied directly to another arc connected cluster, and/or saved locally to use at another time (potentially with modification).
 
 The clone definition being a generic ARM template, can be deployed via existing tools. See https://aka.ms/aio-clone-deploy for details about ways to deploy ARM templates.
 
@@ -12,4 +14,34 @@ Clone is _currently_ compatible with the following IoT Operations instance versi
 
 ## How to use
 
-Ensure you have a clone capable Azure IoT Operations CLI installed.
+Ensure you have a clone capable Azure IoT Operations CLI installed. Then follow one or more examples listed in the examples section.
+
+## Examples
+
+1. Clone an instance and replicate it to a target arc-connected cluster.
+
+```bash
+az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID
+```
+
+2. Clone an instance to a local directory. This option produces a standard ARM template to be manipulated or deployed at your discretion.
+
+```bash
+az iot ops clone -n myinstance -g myresourcegroup --to-dir .
+```
+
+3. Clone and replicate an instance to a target cluster and save to file in the same operation.
+
+```bash
+az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID --to-dir .
+```
+
+## Roadmap
+
+❗ Listed here are ideas. There are no commitments.
+
+➕ Flexibility in what resources are included with clone.
+
+➕ More parameterization and control options.
+
+➕ Instance vs instance [or clone of] analysis.
