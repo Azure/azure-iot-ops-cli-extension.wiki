@@ -18,31 +18,31 @@ Clone is _currently_ compatible with the following IoT Operations instance versi
 
 ## Examples
 
-1. Clone an instance and replicate to a target arc-connected cluster.
+Clone an instance and replicate to a target arc-connected cluster.
 
 ```bash
 az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID
 ```
 
-2. Clone an instance to a local directory. This option produces a standard ARM template to be manipulated or deployed at your discretion.
+Clone an instance to a local directory. This option produces a standard ARM template to be manipulated or deployed at your discretion.
 
 ```bash
 az iot ops clone -n myinstance -g myresourcegroup --to-dir .
 ```
 
-3. Clone and replicate an instance to a target cluster and save to file in the same operation.
+Clone and replicate an instance to a target cluster and save to file in the same operation.
 
 ```bash
 az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID --to-dir .
 ```
 
-4. Clone an instance and replicate to a target arc-connected cluster with `--mode linked`.
+Clone an instance and replicate to a target arc-connected cluster with `--mode linked`.
 
 ```bash
 az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID --mode linked
 ```
 
-This option offers the highest degree of scale when cloning an instance containing a significant number of asset
+^-- This option offers the highest degree of scale when cloning an instance containing a significant number of asset
 related resources.
 
 ## Limitations
