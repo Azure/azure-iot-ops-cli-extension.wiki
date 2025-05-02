@@ -18,7 +18,7 @@ Clone is _currently_ compatible with the following IoT Operations instance versi
 
 ## Notable Options
 
-`--mode`: When mode "`nested`" is used, sub-deployments will be self-contained in the root deployment. When mode "linked" is used, asset related sub-deployments will be split and stored as separate files linked by the root deployment. You typically do not need to use this unless you have a large set of assets and aeps. 
+`--mode`: When mode `nested` is used, sub-deployments will be self-contained in the root deployment. When mode `linked` is used, asset related sub-deployments will be split and stored as separate files linked by the root deployment. You typically do not need to use this unless you have a large set of assets and aeps. 
 
 
 ## Examples
