@@ -13,7 +13,7 @@ Clone is _currently_ compatible with the following IoT Operations instance versi
 ## How to use
 
 - Ensure you have a clone capable Azure IoT Operations CLI installed.
-- Append `--help` to the command to enumerate all parameters and options.
+- Append `--help` to the command `az iot ops clone` to enumerate all parameters and options.
 - Follow one or more examples listed in the examples section.
 
 ## Examples
