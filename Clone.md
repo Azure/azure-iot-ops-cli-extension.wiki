@@ -4,7 +4,7 @@
 
 Clone analyzes an Azure IoT Operations instance then reproduces it in an infrastructure-as-code manner via ARM templates. The output of clone may be applied directly to another arc connected cluster, and/or saved locally to use at another time (potentially with modification).
 
-The clone definition being a generic ARM template, can be deployed via existing tools. See https://aka.ms/aio-clone-deploy for details about ways to deploy ARM templates.
+The clone definition being a generic ARM template, can be deployed via existing tools. See [Azure deployment templates with Azure CLI – Azure Resource Manager - Azure Resource Manager | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-cli) for details about ways to deploy ARM templates.
 
 ## Compatibility
 
