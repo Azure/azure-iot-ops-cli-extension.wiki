@@ -351,5 +351,25 @@ message: '{"title":"Connected","lastTransitionTime":"2025-04-07T23:55:45.7913102
 
 this means you are now connected!
 
+For CA signed enterprise grade certificate, please Save the CA certificate and the CRL in the `aio-opc-ua-broker-issuer-list` secret before proceeding `client add`
+
+```
+# Append CA certificate to the issuer list secret as a new entry
+az iot ops connector opcua issuer add --instance <your instance name> --resource-group <your resource group> --certificate-file "./my-server-ca.der"
+
+# Append the CRL to the issuer list secret as a new entry
+az iot ops connector opcua issuer add --instance <your instance name> --resource-group <your resource group> --certificate-file "./my-server-ca.crl"
+```
+
+For a PEM encoded certificate in a file such as ./my-server-ca.crt, run the following commands:
+
+```
+# Append CA certificate to the issuer list secret as a new entry
+az iot ops connector opcua issuer add --instance <your instance name> --resource-group <your resource group> --certificate-file "./my-server-ca.crt"
+
+# Append the CRL to the issuer list secret as a new entry
+az iot ops connector opcua issuer add --instance <your instance name> --resource-group <your resource group> --certificate-file "./my-server-ca.crl"
+```
+
 
 
