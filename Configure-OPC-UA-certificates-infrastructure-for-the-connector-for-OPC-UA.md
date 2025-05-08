@@ -351,6 +351,7 @@ message: '{"title":"Connected","lastTransitionTime":"2025-04-07T23:55:45.7913102
 
 this means you are now connected!
 
+**Note**
 For CA signed enterprise grade certificate, please Save the CA certificate and the CRL in the `aio-opc-ua-broker-issuer-list` secret before proceeding `client add`
 
 ```
