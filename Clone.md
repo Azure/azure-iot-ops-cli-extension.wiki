@@ -62,10 +62,17 @@ az resource show --name mycluster --resource-group myresourcegroup --resource-ty
 
 ### Using `--to-cluster-id`
 
-Clone an instance and replicate to a target arc-connected cluster.
+Clone an instance and replicate to a target arc-connected cluster using default options.
 
 ```bash
 az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID
+```
+
+This example shows how to customize replication. In this case, changing the location of tracked resources.
+All supported `--param` options are described via `--help`.
+
+```bash
+ az iot ops clone -n myinstance -g myresourcegroup --to-cluster-id $CLUSTER_RESOURCE_ID --param location=eastus
 ```
 
 ### Using `--to-dir`
