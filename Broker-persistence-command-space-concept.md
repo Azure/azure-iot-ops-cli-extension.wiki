@@ -1,23 +1,27 @@
 ## Commands
 
-`*` == optional parameters.
+`*` == required parameters.
 
 ### az iot ops broker persist enable
 
 Enable broker data persistence by creating or replacing a data persistence configuration.
 
-`--max-size*`: `The max size of the message buffer on disk. Default 10G.`
+`--instance*`, `-n`: `Target instance to apply data persistence enablement.`
 
-`--disable-encryption*`: `Flag to disable encryption.`
+`--resource-group*`, `-g`: `Instance resource group.`
 
-`--dynamic-key*`: `User defined key for dynamic persistence.`
+`--max-size`: `The max size of the message buffer on disk. Default 10G.`
 
-`--dynamic-value*`: `User defined value for dynamic persistence.`
+`--disable-encryption`: `Flag to disable encryption.`
+
+`--dynamic-key`: `User defined key for dynamic persistence.`
+
+`--dynamic-value`: `User defined value for dynamic persistence.`
 
 ### az iot ops broker persist disable
 
 Disable broker data persistence by removing the existing data persistence configuration.
 
-`--instance`, `-n`: `Target instance to apply data persistence enablement.`
+`--instance*`, `-n`: `Target instance to apply data persistence enablement.`
 
-`--resource-group`, `-g`: `Instance resource group.`
+`--resource-group*`, `-g`: `Instance resource group.`
