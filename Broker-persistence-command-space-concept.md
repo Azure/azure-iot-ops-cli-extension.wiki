@@ -22,7 +22,7 @@ Enable broker data persistence by creating or replacing a data persistence confi
 
 `--dynamic-value`: `User defined value for dynamic persistence in addition to 'true'.`
 
-`--dynamic-disabled-for`: `Takes one or more enum strings. Values can be 'retain', 'secretstore' or 'subqueue'.`
+`--dynamic-disable-for`: `Takes one or more enum strings. Values can be 'retain', 'secretstore' or 'subqueue'.`
 
 #### Parameter Group: `Retained Messages`
 
