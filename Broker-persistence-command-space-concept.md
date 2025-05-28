@@ -55,3 +55,11 @@ Disable broker data persistence by removing the existing data persistence config
 `--instance*`, `-n`: `Target instance to apply data persistence enablement.`
 
 `--resource-group*`, `-g`: `Instance resource group.`
+
+### az iot ops broker persist show
+
+Show the broker data persistence object.
+
+`--instance*`, `-n`: `Target instance to apply data persistence enablement.`
+
+`--resource-group*`, `-g`: `Instance resource group.`
