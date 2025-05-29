@@ -10,7 +10,7 @@ Modify [existing](https://learn.microsoft.com/en-us/cli/azure/iot/ops?view=azure
 
 `--persist-max-size`: `The max size of the message buffer on disk. Provide a value to enable broker data persistence.`
 
-`--broker-persist-pvc-sc`: `Name of the StorageClass required by the claim.`
+`--persist-pvc-sc`: `Name of the StorageClass required by the claim.`
 
 Maybe:
 
