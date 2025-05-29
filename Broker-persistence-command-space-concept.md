@@ -2,6 +2,21 @@
 
 `*` == required parameters.
 
+### Change notes
+
+Add these to create
+
+- Max size
+- Disable persistence encryption
+- PVC storage class
+
+
+Data persistence policy config is set via
+
+`az iot ops broker persist set`
+
+=================================================================
+
 ### az iot ops broker persist enable
 
 Enable broker data persistence by creating or replacing a data persistence configuration.
