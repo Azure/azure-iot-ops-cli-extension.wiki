@@ -15,6 +15,8 @@ Data persistence policy config is set via
 
 `az iot ops broker persist set`
 
+Remove enable & disable.
+
 =================================================================
 
 ### az iot ops broker persist enable
