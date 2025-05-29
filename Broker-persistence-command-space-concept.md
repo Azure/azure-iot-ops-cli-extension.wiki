@@ -2,36 +2,33 @@
 
 `*` == required parameters.
 
-### Change notes
+### az iot ops create
 
-Add these to create
+Modify [existing](https://learn.microsoft.com/en-us/cli/azure/iot/ops?view=azure-cli-latest#az-iot-ops-create) command.
 
-- Max size
-- Disable persistence encryption
-- PVC storage class
+➕ Add parameter group `Data Persistence` with the following optional parameters:
 
+`--persist-max-size`: `The max size of the message buffer on disk. Default 10G.`
 
-Data persistence policy config is set via
+`--persist-pvc-sc`: `Name of the StorageClass required by the claim.`
 
-`az iot ops broker persist set`
+Maybe:
 
-Remove enable & disable.
+`--persist-disable-encryption`: `Flag to disable data persistence encryption.`
+
+❗ Alternatively any broker config can be provided on create via `--broker-config-file`.
 
 =================================================================
 
-### az iot ops broker persist enable
+➕ Add new command group `az iot ops broker persist`.
 
-Enable broker data persistence by creating or replacing a data persistence configuration.
+### az iot ops broker persist set
+
+Set data persistence policy configuration.
 
 `--instance*`, `-n`: `Target instance to apply data persistence enablement.`
 
 `--resource-group*`, `-g`: `Instance resource group.`
-
-`--max-size`: `The max size of the message buffer on disk. Default 10G.`
-
-`--disable-encryption`: `Flag to disable encryption.`
-
-`--pvc-storage-class`: `Name of the StorageClass required by the claim.`
 
 #### Parameter Group: `Dynamic Settings`
 
@@ -43,9 +40,9 @@ Enable broker data persistence by creating or replacing a data persistence confi
 
 #### Parameter Group: `Retained Messages`
 
-`--retain-msg-mode`: `'All' to persist all retain messages, 'None' to not persist any, 'Custom' to persist only the specified topics.`
+`--retain-mode`: `'All' to persist all retain messages, 'None' to not persist any, 'Custom' to persist only the specified topics.`
 
-`--retain-msg-topics`: `Space-separated list of topics. Required if mode is 'Custom'.`
+`--retain-topics`: `Space-separated list of topics. Required if mode is 'Custom'.`
 
 #### Parameter Group: `State Store`
 
@@ -63,15 +60,7 @@ Enable broker data persistence by creating or replacing a data persistence confi
 
 `--subqueue-client-ids`: `Space-separated list of client IDs of the subscribers, wildcard * supported.`
 
-`--subqueue-topics`: `Space-separated list of topics under which messages would be persisted to disk for each subscriber. Wildcards # and + supported.`
-
-### az iot ops broker persist disable
-
-Disable broker data persistence by removing the existing data persistence configuration.
-
-`--instance*`, `-n`: `Target instance to apply data persistence enablement.`
-
-`--resource-group*`, `-g`: `Instance resource group.`
+~~`--subqueue-topics`: `Space-separated list of topics under which messages would be persisted to disk for each subscriber. Wildcards # and + supported.`~~
 
 ### az iot ops broker persist show
 
