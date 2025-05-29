@@ -32,6 +32,8 @@ Set data persistence policy configuration.
 
 #### Parameter Group: `Dynamic Settings`
 
+Controls if MQTT clients can request for disk persistence via MQTTv5 user property works in addition to other groups (logical OR).
+
 `--dynamic-key`: `User defined key for dynamic persistence in addition to 'aio-persistence'.`
 
 `--dynamic-value`: `User defined value for dynamic persistence in addition to 'true'.`
