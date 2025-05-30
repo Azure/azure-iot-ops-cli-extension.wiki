@@ -70,10 +70,4 @@ Controls if MQTT clients can request for disk persistence via MQTTv5 user proper
 
 ### az iot ops broker persist show
 
-Maybe.
-
-Show the broker data persistence object.
-
-`--instance*`, `-n`: `Target instance to apply data persistence enablement.`
-
-`--resource-group*`, `-g`: `Instance resource group.`
+Not strictly necessary as use can run `az iot ops broker show`.
