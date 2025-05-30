@@ -6,7 +6,7 @@
 
 Modify [existing](https://learn.microsoft.com/en-us/cli/azure/iot/ops?view=azure-cli-latest#az-iot-ops-create) command.
 
-New create feature flag option
+New create feature flag value to enable the broker preview.
 
 `--feature x.y.z=Enabled`
 
