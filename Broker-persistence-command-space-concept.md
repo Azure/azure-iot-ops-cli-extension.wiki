@@ -8,13 +8,15 @@ Modify [existing](https://learn.microsoft.com/en-us/cli/azure/iot/ops?view=azure
 
 ➕ Add parameter group `Data Persistence` with the following optional parameters:
 
+`--enable-broker-persist`: "Flag to enable broker data persistence."
+
 `--persist-max-size`: `The max size of the message buffer on disk. Provide a value to enable broker data persistence.`
 
 `--persist-pvc-sc`: `Name of the StorageClass required by the claim.`
 
 Maybe:
 
-`--persist-disable-encryption`: `Flag to disable data persistence encryption.`
+`--disable-persist-encryption`: `Flag to disable data persistence encryption.`
 
 ❗ Alternatively any broker config can be provided on create via `--broker-config-file`.
 
@@ -38,7 +40,7 @@ Controls if MQTT clients can request for disk persistence via MQTTv5 user proper
 
 `--dynamic-value`: `User defined value for dynamic persistence in addition to 'true'.`
 
-`--dynamic-disable-for`: `Takes one or more enum strings. Values can be 'retain', 'secretstore' or 'subqueue'.`
+`--disable-dynamic`: `Takes one or more enum strings. Values can be 'retain', 'secretstore' or 'subqueue'.`
 
 #### Parameter Group: `Retained Messages`
 
