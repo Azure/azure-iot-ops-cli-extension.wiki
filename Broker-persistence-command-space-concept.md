@@ -8,7 +8,7 @@ Modify [existing](https://learn.microsoft.com/en-us/cli/azure/iot/ops?view=azure
 
 ➕ Add parameter group `Data Persistence` with the following optional parameters:
 
-`--enable-broker-persist`: "Flag to enable broker data persistence."
+`--enable-broker-persist`: `Flag to enable broker data persistence.`
 
 `--persist-max-size`: `The max size of the message buffer on disk. Provide a value to enable broker data persistence.`
 
