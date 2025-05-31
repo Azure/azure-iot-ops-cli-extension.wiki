@@ -12,7 +12,9 @@ New create feature flag value to enable the broker preview.
 
 ➕ Add parameter group `Data Persistence` with the following optional parameters:
 
-`--persist-max-size`: `The max size of the message buffer on disk. Provide a value to enable broker data persistence.`
+`--enable-persist`: `Flag to enable broker data persistence.`
+
+`--persist-max-size`: `The max size of the message buffer on disk. Default 10G.`
 
 `--persist-pvc-sc`: `Name of the StorageClass required by the claim.`
 
@@ -33,16 +35,6 @@ Set data persistence policy configuration.
 `--instance*`, `-n`: `Target instance to apply data persistence enablement.`
 
 `--resource-group*`, `-g`: `Instance resource group.`
-
-#### Parameter Group: `Dynamic Settings`
-
-Controls if MQTT clients can request for disk persistence via MQTTv5 user property works in addition to other groups (logical OR).
-
-`--dynamic-key`: `User defined key for dynamic persistence in addition to 'aio-persistence'.`
-
-`--dynamic-value`: `User defined value for dynamic persistence in addition to 'true'.`
-
-`--disable-dynamic`: `Takes one or more enum strings. Values can be 'retain', 'secretstore' or 'subqueue'.`
 
 #### Parameter Group: `Retained Messages`
 
@@ -68,6 +60,16 @@ Controls if MQTT clients can request for disk persistence via MQTTv5 user proper
 
 ~~`--subqueue-topics`: `Space-separated list of topics under which messages would be persisted to disk for each subscriber. Wildcards # and + supported.`~~
 
+#### Parameter Group: `Dynamic Settings`
+
+Controls if MQTT clients can request for disk persistence via MQTTv5 user property works in addition to other groups (logical OR).
+
+`--dynamic-key`: `User defined key for dynamic persistence in addition to 'aio-persistence'.`
+
+`--dynamic-value`: `User defined value for dynamic persistence in addition to 'true'.`
+
+`--disable-dynamic-for`: `Takes one or more enum strings. Values can be 'retain', 'secretstore' or 'subqueue'.`
+
 ### az iot ops broker persist show
 
-Not strictly necessary as use can run `az iot ops broker show`.
+Not strictly necessary as user can run `az iot ops broker show`.
