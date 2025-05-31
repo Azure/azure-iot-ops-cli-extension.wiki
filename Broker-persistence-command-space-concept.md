@@ -12,7 +12,7 @@ New create feature flag value to enable the broker preview.
 
 ➕ Add parameter group `Data Persistence` with the following optional parameters:
 
-`--enable-persist`: `Flag to enable broker data persistence.`
+`--persist-data`: `Flag to enable broker data persistence.`
 
 `--persist-max-size`: `The max size of the message buffer on disk. Default 10G.`
 
@@ -73,3 +73,11 @@ Controls if MQTT clients can request for disk persistence via MQTTv5 user proper
 ### az iot ops broker persist show
 
 Not strictly necessary as user can run `az iot ops broker show`.
+
+
+### Examples
+
+Minimum to enable broker data persistence on IoT Operations deployment.
+
+```bash
+az iot ops create -n myinstance -g mygroup --cluster mycluster --sr-resource-id $SR_RESOURCE_ID --feature x.y.z=Enabled --persist-data
