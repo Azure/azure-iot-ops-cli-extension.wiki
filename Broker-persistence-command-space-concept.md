@@ -78,7 +78,7 @@ Not strictly necessary as user can run `az iot ops broker show`.
 Minimum to enable broker data persistence on IoT Operations deployment.
 
 ```bash
-az iot ops create -n myinstance -g mygroup --cluster mycluster --sr-resource-id $SR_RESOURCE_ID --feature x.y.z=Enabled --persist-data
+az iot ops create -n myinstance -g mygroup --cluster mycluster --sr-resource-id $SR_RESOURCE_ID --feature x.y.z=Enabled --persist-max-size 1Gi
 ```
 
 Post-deploy persistence policy config examples 
