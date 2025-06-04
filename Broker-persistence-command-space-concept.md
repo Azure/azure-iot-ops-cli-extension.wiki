@@ -12,9 +12,7 @@ New create feature flag value to enable the broker preview.
 
 ➕ Add parameter group `Data Persistence` with the following optional parameters:
 
-`--persist-data`: `Flag to enable broker data persistence.`
-
-`--persist-max-size`: `The max size of the message buffer on disk. Default 10G.`
+`--persist-max-size`: `The max size of the message buffer on disk. Providing this value will enable broker data persistence.`
 
 `--persist-pvc-sc`: `Name of the StorageClass required by the claim.`
 
