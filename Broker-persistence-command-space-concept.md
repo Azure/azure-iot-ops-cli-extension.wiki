@@ -90,5 +90,13 @@ az iot ops broker persist set -n myinstance -g mygroup --statestore-mode All
 ```
 
 ```bash
+az iot ops broker persist set -n myinstance -g mygroup --statestore-mode Custom --statestore-str-keys key1 key2 --statestore-str-keys key3 key4
+```
+
+```bash
 az iot ops broker persist set -n myinstance -g mygroup --retain-mode Custom --retain-topics topic1 topic2 "topic 3"
+```
+
+```bash
+az iot ops broker persist set -n myinstance -g mygroup --subqueue-mode Custom --subqueue-client-ids myclient-* thisclient1 --retain-mode Custom --disable-dynamic-for retain
 ```
