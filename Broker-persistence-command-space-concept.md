@@ -98,5 +98,10 @@ az iot ops broker persist set -n myinstance -g mygroup --retain-mode Custom --re
 ```
 
 ```bash
-az iot ops broker persist set -n myinstance -g mygroup --subqueue-mode Custom --subqueue-client-ids myclient-* thisclient1 --retain-mode Custom --disable-dynamic-for retain --dynamic-key disk-persistence --dynamic-value disk
+az iot ops broker persist set -n myinstance -g mygroup \
+--statestore-mode All \
+--subqueue-mode Custom --subqueue-client-ids myclient-* thisclient1 \
+--retain-mode Custom --retain-topics my/+/topics \
+--dynamic-key disk-persistence --dynamic-value disk \
+--disable-dynamic-for retain
 ```
