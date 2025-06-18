@@ -8,6 +8,34 @@ Any IoT Operations version listed can be deployed by installing the CLI for the 
 az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 ```
 
+## `2506`
+
+**CLI**
+
+| Version |
+| --- |
+| `1.6.0` |
+
+**Core**
+
+| Arc Extension | Version | Train |
+| --- | --- | --- |
+| `IoT Operations` | `1.1.59` | `stable` |
+
+| Component | Version |
+| --- | --- |
+| `Mqtt Broker` | `1.1.17` |
+| `Dataflows` | `1.1.15` |
+
+**Dependencies**
+
+| Arc Extension | Version | Train |
+| --- | --- | --- |
+| `Container Storage` | `2.5.3` | `stable` |
+| `Platform` | `0.7.21` | `preview` |
+| `Secret Store` | `0.9.4` | `preview` |
+
+
 ## `2504`
 
 **CLI**
