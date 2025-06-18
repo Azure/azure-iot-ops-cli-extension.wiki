@@ -14,7 +14,7 @@ az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 
 | Version |
 | --- |
-| `1.6.0` |
+| `1.7.0` |
 
 **Core**
 
