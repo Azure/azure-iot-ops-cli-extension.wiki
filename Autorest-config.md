@@ -1,5 +1,5 @@
 ```bash
-npm install -g autorest@3.7.1
+npm install -g autorest@3.7.2
 ```
 
 ```bash
