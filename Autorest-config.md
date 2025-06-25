@@ -4,7 +4,7 @@ npm install -g autorest@3.7.2
 
 ```bash
 # With respect to Azure CLI >= 2.62.0, azure.mgmt.core >= 1.3.2, azure.core >= 1.28.0
-autorest --use=@autorest/python@6.13.19 --use=@autorest/modelerfour@4.27.1 --use=@autorest/core@3.10.2
+autorest --use=@autorest/python@6.13.19 --use=@autorest/modelerfour@4.27.1 --version=3.10.2
 ```
 
 ```yaml
