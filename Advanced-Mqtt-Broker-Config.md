@@ -1,6 +1,6 @@
 Currently, the Azure IoT Operations mqtt broker configuration cannot be changed after deployment. To support this limitation, the `az iot ops create` command accepts custom broker configurations via `--broker-config-file`.
 
-The `--broker-config-file` should point to a file in JSON format with the desired broker configuration. Bicep input is not yet supported. The broker config file should contain the desired properties of the ARM `microsoft.iotoperations/instances/brokers` resource.
+The `--broker-config-file` should point to a file in JSON format with the desired broker configuration. Bicep input is not yet supported. The broker config file should contain the desired **properties **of the ARM `microsoft.iotoperations/instances/brokers` resource.
 
 ### Example
 
