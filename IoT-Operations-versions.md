@@ -12,9 +12,9 @@ az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 
 **CLI**
 
-| Version |
-| --- |
-| `1.7.0` |
+| Version | Notes |
+| --- | --- |
+| `1.7.0` | [link](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.7.0) |
 
 **Core**
 
