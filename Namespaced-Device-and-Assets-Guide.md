@@ -22,11 +22,11 @@ Once you have created a device, create inbound endpoints. You can choose a speci
 - onvif
 - opcua
 
-To create a custom device inbound endpoint, please use: 
+To create a ONVIF device inbound endpoint, please use: 
 
-`az iot ops ns device endpoint inbound create custom --device myDevice --instance myInstance -g myInstanceRg --name myCustomEndpoint --endpoint-address <valid endpoint address>`
+`az iot ops ns device endpoint inbound create onvif --device myDevice --instance myInstance -g myInstanceRg --name myCustomEndpoint --endpoint-address <valid endpoint address>`
 
-You can replace the custom with one of the other three types to create other types of inbound endpoints. You can mix different types within one device.
+You can replace the onvif with one of the other three types to create other types of inbound endpoints. You can include different types within one device.
 
 ## Namespace Assets
 
@@ -37,10 +37,10 @@ _Note:_ The asset commands will be broken up by type to ensure you can modify th
 
 Once you have your device and inbound endpoint, you can create an asset pointing to that device inbound endpoint.
 
-To create an asset, use:
+To create an ONVIF asset, use:
 
-`az iot ops ns asset custom create --name mycustomasset --instance myInstance -g myInstanceRg --device myDevice --endpoint myCustomEndpoint`
+`az iot ops ns asset onvif create --name mycustomasset --instance myInstance -g myInstanceRg --device myDevice --endpoint myCustomEndpoint`
 
-You can replace custom with the other types to create other types of assets.
+You can replace onvif with the other types to create other types of assets.
 
-_Note:_ you will want to use the same "asset command type" with respect to your device inbound endpoint. Custom is the only type allowed for all and should be only used for experimental testing. For example, if you created an opcua endpoint, you can only use `az iot ops ns asset custom` and `az iot ops ns asset opcua` commands. This is to ensure you can set up your asset and device to work together.
+_Note:_ you will need to use the same "asset command type" with respect to your device inbound endpoint. Custom is the only type allowed for all and should be only used for experimental testing. For example, if you created an ONVIF endpoint, you can only use `az iot ops ns asset onvif` commands (and `az iot ops ns asset custom` commands for experimental cases). This is to ensure you can set up your asset and device to work together.
