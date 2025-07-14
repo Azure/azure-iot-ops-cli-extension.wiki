@@ -24,7 +24,7 @@ Once you have created a device, create inbound endpoints. You can choose a speci
 
 To create a ONVIF device inbound endpoint, please use: 
 
-`az iot ops ns device endpoint inbound create onvif --device myDevice --instance myInstance -g myInstanceRg --name myCustomEndpoint --endpoint-address <valid endpoint address>`
+`az iot ops ns device endpoint inbound add onvif --device myDevice --instance myInstance -g myInstanceRg --name myCustomEndpoint --endpoint-address <valid endpoint address>`
 
 You can replace the onvif with one of the other three types to create other types of inbound endpoints. You can include different types within one device.
 
