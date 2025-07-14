@@ -1,4 +1,4 @@
-To create namespace devices and assets, you need to ensure your AIO instance is first using at least version <insert version later>. You can also check with 
+To create namespace devices and assets, you need to ensure your AIO instance is first using at least version `1.2.30` You can also check with 
 
 `az iot ops show -n myInstance -g myRg` 
 
