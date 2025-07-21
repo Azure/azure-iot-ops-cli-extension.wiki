@@ -8,7 +8,12 @@ Any IoT Operations version listed can be deployed by installing the CLI for the 
 az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 ```
 
-## `2506`
+## `1.2.x`
+
+
+## `1.1.x`
+
+### `2506`
 
 **CLI**
 
@@ -36,7 +41,7 @@ az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 | `Secret Store` | `0.9.4` | `preview` |
 
 
-## `2504`
+### `2504`
 
 **CLI**
 
@@ -65,8 +70,9 @@ az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 | `Platform` | `0.7.12` | `preview` |
 | `Secret Store` | `0.8.2` | `preview` |
 
+## `1.0.x`
 
-## `2503`
+### `2503`
 
 **CLI**
 
@@ -94,7 +100,7 @@ az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 | `Platform` | `0.7.11` | `preview` |
 | `Secret Store` | `0.8.2` | `preview` |
 
-## `2502`
+### `2502`
 
 **CLI**
 
@@ -124,7 +130,7 @@ az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 | `Secret Store` | `0.7.5` | `preview` |
 
 
-## `2501`
+### `2501`
 
 **CLI**
 
@@ -154,7 +160,7 @@ az extension add --upgrade --name azure-iot-ops [--version x.y.z]
 | `Secret Store` | `0.6.7` | `preview` |
 
 
-## `2411`
+### `2411`
 
 **CLI**
 
