@@ -40,14 +40,17 @@ az extension show --name azure-iot-ops
 ---
 
 ### AIO 1.1.x Series
+> Series Summary
 
-| Release Moniker | Release Date | AIO Version | Supported CLI Versions |
-|-----------------|--------------|-------------|------------------------|
-| 2506 | 2025-06 | 1.1.59 | 1.7.0 |
-| 2504 | 2025-04 | 1.1.19 | 1.5.0, 1.4.0 |
+| Release Moniker | Release Date | AIO Version | Upgrade From | Supported CLI Versions |
+|-----------------|--------------|-------------|-------------|------------------------|
+| 2506 | 2025-06-20 | 1.1.59 | 1.1.x, 1.0.x | 1.7.0 |
+| 2504 | 2025-04-29 | 1.1.19 | 1.0.x | 1.5.0, 1.4.0 |
 
 #### Release Moniker: 2506
 **AIO Version:** 1.1.59 | **Release Date:** June 20th, 2025
+
+⏫ **Upgrade From (AIO):** 1.1.x, 1.0.x
 
 **Core Components**
 | Component | Version |
@@ -61,13 +64,13 @@ az extension show --name azure-iot-ops
 **Dependency Extensions**
 | Extension | Version | Train |
 |-----------|---------|---------|
-| Azure Container Storage | 2.5.3 | stable |
-| Azure IoT Operations Platform | 0.7.21 | preview |
-| Azure Key Vault Secret Store | 0.9.4 | preview |
+| Container Storage | 2.5.3 | stable |
+| IoT Operations Platform | 0.7.21 | preview |
+| Key Vault Secret Store | 0.9.4 | preview |
 
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 1.7.0 | 2025-06-20 | Latest, optimized for 2506 |
+| 1.7.0 | 2025-06-20 | [Latest](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.7.0) |
 
 ---
