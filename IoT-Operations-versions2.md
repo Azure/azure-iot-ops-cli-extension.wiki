@@ -47,14 +47,14 @@ az extension show --name azure-iot-ops
 | 2506 | 2025-06-20 | 1.1.59 | 1.1.x, 1.0.x | 1.7.0 |
 | 2504 | 2025-04-29 | 1.1.19 | 1.0.x | 1.5.0, 1.4.0 |
 
----
+<details>
+<summary><strong>📋 2506 Details</strong></summary>
+
 #### **Release Moniker**: 2506
 
 **AIO Version:** 1.1.0 **|** **Release Date:** June 20th, 2025 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.1.x, 1.0.x
-
----
 
 **Core Components**
 | Component | Version |
@@ -77,4 +77,4 @@ az extension show --name azure-iot-ops
 |-------------|--------------|-------|
 | 1.7.0 | 2025-06-20 | [Latest](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.7.0) |
 
----
+</details>
