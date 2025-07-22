@@ -8,6 +8,9 @@ To work with a specific version of Azure IoT Operations, first install the compa
 # Install latest GA CLI version
 az extension add --upgrade --name azure-iot-ops
 
+# Install latest CLI version allowing preview builds
+az extension add --upgrade --name azure-iot-ops --allow-preview
+
 # Install specific CLI version for your target AIO version
 az extension add --upgrade --name azure-iot-ops --version <version>
 
