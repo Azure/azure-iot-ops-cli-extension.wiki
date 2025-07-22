@@ -33,9 +33,9 @@ az extension show --name azure-iot-ops
 #### AIO 1.2.x Series (TBD)
 > _Upcoming release series_
 
-| Release Moniker | Release Date | AIO Version | Supported CLI Versions |
-|-----------------|--------------|-------------|------------------------|
-| 2507 (preview) | TBD | 1.2.x | 2.0.0b1 (preview) |
+| Release Moniker | Release Date | AIO Version | Upgrade From | Supported CLI Versions |
+|-----------------|--------------|-------------|-------------|------------------------|
+| 2507 (preview) | TBD | 1.2.x | ❌ | 2.0.0b1 (preview) |
 
 #### AIO 1.1.x Series
 > Series summary
