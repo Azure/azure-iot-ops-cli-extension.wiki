@@ -47,27 +47,24 @@ az extension show --name azure-iot-ops
 **AIO Version:** 1.1.59 | **Release Date:** June 20th, 2025
 
 **Core Components**
-| Component | Version | Chart Version |
-|-----------|---------|---------------|
-| Azure IoT Operations | 1.1.1 | 1.1.1 |
-| Azure IoT MQ | 0.6.0 | 0.6.0 |
-| Azure IoT Data Processor (Dataflows) | 0.5.1 | 0.5.1 |
-| Azure IoT OPC UA Broker | 0.4.0 | 0.4.0 |
-| Azure IoT Akri | 0.3.1 | 0.3.1 |
-| Azure IoT Layered Network Management | 0.2.0 | 0.2.0 |
-| Azure IoT Operations Orchestrator | 0.3.0 | 0.3.0 |
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 0.6.0 |
+| Data Flows | 0.5.1 |
+| Connectors | 1.1.13 |
+| Akri | 0.7.13 |
+| Schema Registry | 0.1.18 |
 
 **Dependency Extensions**
-| Extension | Version | Required |
-|-----------|---------|----------|
-| Azure Container Storage | 0.2.0 | Yes |
-| Azure IoT Operations Platform | 0.3.0 | Yes |
-| Azure Key Vault Secret Store | 1.5.3 | Yes |
+| Extension | Version | Train |
+|-----------|---------|---------|
+| Azure Container Storage | 2.5.3 | stable |
+| Azure IoT Operations Platform | 0.7.21 | preview |
+| Azure Key Vault Secret Store | 0.9.4 | preview |
 
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 1.1.1 | 2025-06-15 | Latest, optimized for 2506 |
-| 1.1.0 | 2025-06-01 | Fully compatible |
+| 1.7.0 | 2025-06-20 | Latest, optimized for 2506 |
 
 ---
