@@ -49,7 +49,7 @@ az extension show --name azure-iot-ops
 
 ## AIO 1.1.x
 
-### 2506
+### [2506](https://github.com/Azure/azure-iot-operations/releases/tag/v1.1.59)
 
 **AIO Version:** 1.1.59 **|** **Release Date:** June 20th, 2025 **|** **Release Train:** stable
 
@@ -79,7 +79,7 @@ az extension show --name azure-iot-ops
 
 ---
 
-### 2504
+### [2504](https://github.com/Azure/azure-iot-operations/releases/tag/v1.1.19)
 
 **AIO Version:** 1.1.19 **|** **Release Date:** April 29th, 2025 **|** **Release Train:** stable
 
