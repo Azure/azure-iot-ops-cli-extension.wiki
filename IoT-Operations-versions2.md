@@ -51,18 +51,19 @@ az extension show --name azure-iot-ops
 
 ### 2506
 
-**AIO Version:** 1.1.0 **|** **Release Date:** June 20th, 2025 **|** **Release Train:** stable
+**AIO Version:** 1.1.59 **|** **Release Date:** June 20th, 2025 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.1.x, 1.0.x
 
 **Core Components**
 | Component | Version |
 |-----------|---------|
-| Mqtt Broker | 0.6.0 |
-| Data Flows | 0.5.1 |
+| Mqtt Broker | 1.1.17 |
+| Data Flows | 1.1.15 |
 | Connectors | 1.1.13 |
 | Akri | 0.7.13 |
 | Schema Registry | 0.1.18 |
+| Device Registry | 1.0.0 |
 
 **Dependency Extensions**
 | Extension | Version | Train |
@@ -74,4 +75,35 @@ az extension show --name azure-iot-ops
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 1.7.0 | 2025-06-20 | [Latest](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.7.0) |
+| 1.7.0 | 2025-06-20 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.7.0) |
+
+---
+
+### 2504
+
+**AIO Version:** 1.1.19 **|** **Release Date:** April 29th, 2025 **|** **Release Train:** stable
+
+⏫ **Upgrade From (AIO):** 1.1.x, 1.0.x
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.1.7 |
+| Data Flows | 1.1.8 |
+| Connectors | 1.1.7 |
+| Akri | 0.7.10 |
+| Schema Registry | 0.1.17 |
+| Device Registry | 1.0.0 |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|---------|
+| Container Storage | 2.4.0 | stable |
+| IoT Operations Platform | 0.7.12 | preview |
+| Key Vault Secret Store | 0.8.2 | preview |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 1.5.0 | 2025-05-08 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.5.0) |
+| 1.4.0 | 2025-04-25 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.4.0) |
