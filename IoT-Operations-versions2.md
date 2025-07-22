@@ -83,7 +83,7 @@ az extension show --name azure-iot-ops
 
 **AIO Version:** 1.1.19 **|** **Release Date:** April 29th, 2025 **|** **Release Train:** stable
 
-⏫ **Upgrade From (AIO):** 1.1.x, 1.0.x
+⏫ **Upgrade From (AIO):** 1.0.x
 
 **Core Components**
 | Component | Version |
