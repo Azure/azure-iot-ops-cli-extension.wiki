@@ -20,11 +20,11 @@ az extension show --name azure-iot-ops
 
 ### CLI Version Selection by AIO Version
 
-| Target AIO Version | Latest CLI Version | Alternative CLI Versions |
-|-------------------|------------------------|-------------------------|
-| 1.2.x | 2.0.0b1 | - |
-| 1.1.x | 1.7.0 | 1.5.0, 1.4.0 |
-| 1.0.x | 1.3.0 | 1.2.0, 1.1.0, 1.0.0 |
+| Target AIO Version | Latest CLI Version |
+|-------------------|------------------------|
+| 1.2.x | 2.0.0b1 |
+| 1.1.x | 1.7.0 |
+| 1.0.x | 1.3.0 |
 
 ---
 
