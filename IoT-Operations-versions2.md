@@ -87,7 +87,7 @@ az extension show --name azure-iot-ops
 
 ### [2506](https://github.com/Azure/azure-iot-operations/releases/tag/v1.1.59)
 
-**AIO Version:** 1.1.59 **|** **Release Date:** June 20th, 2025 **|** **Release Train:** stable
+**AIO Version:** 1.1.59 **|** **Release Date:** June 20, 2025 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.1.x, 1.0.x
 
@@ -117,7 +117,7 @@ az extension show --name azure-iot-ops
 
 ### [2504](https://github.com/Azure/azure-iot-operations/releases/tag/v1.1.19)
 
-**AIO Version:** 1.1.19 **|** **Release Date:** April 29th, 2025 **|** **Release Train:** stable
+**AIO Version:** 1.1.19 **|** **Release Date:** April 29, 2025 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.0.x
 
@@ -148,7 +148,7 @@ az extension show --name azure-iot-ops
 
 ### [2503](https://github.com/Azure/azure-iot-operations/releases/tag/v1.0.34)
 
-**AIO Version:** 1.0.34 **|** **Release Date:** March 19th, 2025 **|** **Release Train:** stable
+**AIO Version:** 1.0.34 **|** **Release Date:** March 19, 2025 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.0.x
 
@@ -178,7 +178,7 @@ az extension show --name azure-iot-ops
 
 ### [2502](https://github.com/Azure/azure-iot-operations/releases/tag/v1.0.15)
 
-**AIO Version:** 1.0.15 **|** **Release Date:** February 18th, 2025 **|** **Release Train:** stable
+**AIO Version:** 1.0.15 **|** **Release Date:** February 18, 2025 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.0.x
 
@@ -209,7 +209,7 @@ az extension show --name azure-iot-ops
 
 ### [2501](https://github.com/Azure/azure-iot-operations/releases/tag/v1.0.9-2501)
 
-**AIO Version:** 1.0.9 **|** **Release Date:** January 21st, 2025 **|** **Release Train:** stable
+**AIO Version:** 1.0.9 **|** **Release Date:** January 21, 2025 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.0.x
 
@@ -235,5 +235,36 @@ az extension show --name azure-iot-ops
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
 | 1.1.0 | 2025-01-21 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.1.0) |
+
+---
+
+### [2411](https://github.com/Azure/azure-iot-operations/releases/tag/v1.0.9-2501) GA
+
+**AIO Version:** 1.0.9 **|** **Release Date:** November 13, 2025 **|** **Release Train:** stable
+
+⏫ **Upgrade From (AIO):** 1.0.x
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.0.6 |
+| Data Flows | 1.0.6 |
+| Connectors | x |
+| Akri | x |
+| Schema Registry | x |
+| Device Registry | x |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|---------|
+| Container Storage | 2.2.2 | stable |
+| IoT Operations Platform | 0.7.6 | preview |
+| Key Vault Secret Store | 0.6.7 | preview |
+| Open Service Mesh | 1.2.10 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 1.0.0 | 2024-11-13 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.0.0) |
 
 ---
