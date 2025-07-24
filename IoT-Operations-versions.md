@@ -30,7 +30,7 @@ az extension show --name azure-iot-ops
 
 ## Version Matrix by AIO Release
 
-#### AIO 1.2.x Series (TBD)
+#### AIO 1.2.x Series
 > _Upcoming release series_
 
 | Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
