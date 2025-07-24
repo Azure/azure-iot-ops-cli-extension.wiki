@@ -246,7 +246,7 @@ az extension show --name azure-iot-ops
 
 ### [2411](https://github.com/Azure/azure-iot-operations/releases/tag/v1.0.9-2501) GA
 
-**AIO Version:** 1.0.9 **|** **Release Date:** November 13, 2025 **|** **Release Train:** stable
+**AIO Version:** 1.0.9 **|** **Release Date:** November 13, 2024 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.0.x
 
