@@ -216,8 +216,8 @@ az extension show --name azure-iot-ops
 **Core Components**
 | Component | Version |
 |-----------|---------|
-| Mqtt Broker | 1.0.6 |
-| Data Flows | 1.0.6 |
+| Mqtt Broker | 1.0.4 |
+| Data Flows | 1.0.5 |
 | Connectors | x |
 | Akri | x |
 | Schema Registry | x |
@@ -247,8 +247,8 @@ az extension show --name azure-iot-ops
 **Core Components**
 | Component | Version |
 |-----------|---------|
-| Mqtt Broker | 1.0.6 |
-| Data Flows | 1.0.6 |
+| Mqtt Broker | 1.0.4 |
+| Data Flows | 1.0.5 |
 | Connectors | x |
 | Akri | x |
 | Schema Registry | x |
