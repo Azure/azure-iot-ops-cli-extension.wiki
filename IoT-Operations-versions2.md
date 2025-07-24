@@ -175,3 +175,34 @@ az extension show --name azure-iot-ops
 | 1.3.0 | 2025-03-19 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.3.0) |
 
 ---
+
+### [2502](https://github.com/Azure/azure-iot-operations/releases/tag/v1.0.15)
+
+**AIO Version:** 1.0.15 **|** **Release Date:** February 18th, 2025 **|** **Release Train:** stable
+
+⏫ **Upgrade From (AIO):** 1.0.x
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.0.6 |
+| Data Flows | 1.0.6 |
+| Connectors | x |
+| Akri | x |
+| Schema Registry | x |
+| Device Registry | x |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|---------|
+| Container Storage | 2.2.4 | stable |
+| IoT Operations Platform | 0.7.11 | preview |
+| Key Vault Secret Store | 0.7.5 | preview |
+| Open Service Mesh | 1.2.10 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 1.2.0 | 2025-02-18 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.2.0) |
+
+---
