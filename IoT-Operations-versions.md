@@ -35,7 +35,7 @@ az extension show --name azure-iot-ops
 
 | Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|--------------|-------------|-------------|------------------------|
-| 2507 (preview) | TBD | 1.2.34 | ❌ | 2.0.0b1 (preview) |
+| 2507 (preview) | TBD | 1.2.35 | ❌ | 2.0.0b1 (preview) |
 
 #### AIO 1.1.x Series
 > Series summary
