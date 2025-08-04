@@ -69,7 +69,7 @@ az extension show --name azure-iot-ops
 | Component | Version |
 |-----------|---------|
 | Mqtt Broker | 1.2.5 |
-| Data Flows | 1.2.9 |
+| Data Flows | 1.2.10 |
 | Connectors | 1.2.22 |
 | Akri | 0.8.8 |
 | Schema Registry | 0.1.22 |
