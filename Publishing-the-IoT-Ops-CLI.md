@@ -4,6 +4,8 @@
 
 Ensure target release branch is up to date with expected payload. Note the commit.
 
+> Here is a GitHub [method](https://github.com/Azure/azure-iot-ops-cli-extension/compare/v1.7.0...release/2508) to compare a release branch to a previous release.
+
 ![image](https://github.com/user-attachments/assets/91933b62-1f60-4f1c-82cd-e6a31cb4096a)
 
 ## Produce Secure Build
