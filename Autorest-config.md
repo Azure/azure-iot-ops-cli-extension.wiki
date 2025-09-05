@@ -2,10 +2,8 @@
 npm install -g autorest@3.7.2
 ```
 
-```bash
-# With respect to Azure CLI >= 2.62.0, azure.mgmt.core >= 1.3.2, azure.core >= 1.28.0
-autorest --use=@autorest/python@6.13.19 --use=@autorest/modelerfour@4.27.1 --version=3.10.2
-```
+Navigate to the location of the readme.md file for the respective swagger. 
+In the readme.md file (general md), add the below in the correct API tag after the input file.
 
 ```yaml
 input-file: X
@@ -19,4 +17,10 @@ basic-setup-py: true
 clear-output-folder: true
 black: true
 no-namespace-folders: true
+```
+
+Run the following command from the same directory:
+```bash
+# With respect to Azure CLI >= 2.62.0, azure.mgmt.core >= 1.3.2, azure.core >= 1.28.0
+autorest --use=@autorest/python@6.13.19 --use=@autorest/modelerfour@4.27.1 --version=3.10.2
 ```
