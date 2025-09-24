@@ -22,7 +22,7 @@ az extension show --name azure-iot-ops
 
 | Target AIO Version | Latest CLI Version |
 |-------------------|------------------------|
-| 1.2.x | 2.0.0b2 |
+| 1.2.x | 2.0.0b3 |
 | 1.1.x | 1.7.1 |
 | 1.0.x | 1.3.0 |
 
