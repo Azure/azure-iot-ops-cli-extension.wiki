@@ -7,7 +7,6 @@ This wiki provides comprehensive information about the Azure IoT Operations supp
 - [Common Labeling Patterns](#common-labeling-patterns)
 - [Support Bundle Architecture](#support-bundle-architecture)
 - [Integration Testing](#integration-testing)
-- [Contributing](#contributing)
 
 ---
 
