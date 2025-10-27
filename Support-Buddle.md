@@ -658,14 +658,14 @@ To help maintain the common labeling contract, a label validation script is avai
 
 ### Bundle Creation Fails
 - Check cluster connectivity: `kubectl cluster-info`
-- Verify Azure credentials: `az account show`
+- Verify Azure credentials only if you are using Azure Kubernetes clusters:  `az account show`
 - Check extension version: `az extension show -n azure-iot-ops`
 
 ### Resources Missing from Bundle
 - Verify resources exist: `kubectl get <resource> -n <namespace>`
 - Check labels: `kubectl get <resource> -n <namespace> --show-labels`
 - Test label selector: `kubectl get <resource> -n <namespace> -l "<selector>"`
-- Review API version compatibility in help text
+- Review API version compatibility in help text: `kubectl api-resources`
 
 ### Integration Tests Fail
 - Ensure cluster has AIO deployed
