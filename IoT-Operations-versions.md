@@ -31,7 +31,7 @@ az extension show --name azure-iot-ops
 ## Version Matrix by AIO Release
 
 #### AIO 1.2.x Series
-> _Upcoming release series_
+> Latest Series summa
 
 | Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|--------------|-------------|-------------|------------------------|
@@ -62,11 +62,40 @@ az extension show --name azure-iot-ops
 
 ## AIO 1.2.x
 
+### [2510](https://github.com/Azure/azure-iot-operations/releases/tag/v1.2.112)
+
+**AIO Version:** 1.2.112 **|** **Release Date:** Nov 5, 2025 **|** **Release Train:** stable
+
+⏫ **Upgrade From (AIO):** 1.1.69, 1.1.59
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.3.6 |
+| Data Flows | 1.3.10 |
+| Connectors | 1.2.83 |
+| Akri | 1.0.14 |
+| Schema Registry | 1.3.1 |
+| Device Registry | 1.1.8 |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|---------|
+| Cert Manager | 0.6.2 | stable |
+| Key Vault Secret Store | 1.0.2 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 2.0.1 | Oct 29, 2025 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.0.1) |
+
+---
+
 ### [2507](https://github.com/Azure/azure-iot-operations/releases/tag/v1.2.36)
 
 **AIO Version:** 1.2.36 **|** **Release Date:** July 31, 2025 **|** **Release Train:** preview
 
-⏫ **Upgrade From (AIO):** ❌ 
+⏫ **Upgrade From (AIO):** ❌
 
 **Core Components**
 | Component | Version |
