@@ -77,6 +77,7 @@ az extension show --name azure-iot-ops
 | Akri | 1.0.14 |
 | Schema Registry | 1.3.1 |
 | Device Registry | 1.1.8 |
+| AIO Observability | 0.2.27 |
 
 **Dependency Extensions**
 | Extension | Version | Train |
@@ -136,6 +137,7 @@ az extension show --name azure-iot-ops
 | Akri | 0.8.8 |
 | Schema Registry | 0.1.22 |
 | Device Registry | 1.1.2 |
+| AIO Observability | 0.2.6 |
 
 **Dependency Extensions**
 | Extension | Version | Train |
@@ -147,7 +149,7 @@ az extension show --name azure-iot-ops
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 2.0.0b1 | X | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.0.0b1) |
+| 2.0.0b2 | July 30, 2025 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.0.0b2) |
 
 ---
 
@@ -168,6 +170,7 @@ az extension show --name azure-iot-ops
 | Akri | 0.7.13 |
 | Schema Registry | 0.1.18 |
 | Device Registry | 1.0.0 |
+| AIO Observability | 0.1.4 |
 
 **Dependency Extensions**
 | Extension | Version | Train |
@@ -179,7 +182,7 @@ az extension show --name azure-iot-ops
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 1.7.0 | 2025-06-20 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.7.0) |
+| 1.7.0 | June 17, 2025 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.7.0) |
 
 ---
 
@@ -196,8 +199,9 @@ az extension show --name azure-iot-ops
 | Data Flows | 1.1.8 |
 | Connectors | 1.1.7 |
 | Akri | 0.7.10 |
-| Schema Registry | 0.1.17 |
+| Schema Registry | 0.1.15 |
 | Device Registry | 1.0.0 |
+| AIO Observability | 0.0.7 |
 
 **Dependency Extensions**
 | Extension | Version | Train |
@@ -209,8 +213,8 @@ az extension show --name azure-iot-ops
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 1.5.0 | 2025-05-08 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.5.0) |
-| 1.4.0 | 2025-04-25 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.4.0) |
+| 1.5.0 | May 8, 2025 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.5.0) |
+| 1.4.0 | April 25, 2025 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v1.4.0) |
 
 ## AIO 1.0.x
 
