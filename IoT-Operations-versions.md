@@ -65,7 +65,7 @@ az extension show --name azure-iot-ops
 
 ### [2512](https://github.com/Azure/azure-iot-operations/releases/tag/v1.2.154)
 
-**AIO Version:** 1.2.154 **|** **Release Date:** X **|** **Release Train:** stable
+**AIO Version:** 1.2.154 **|** **Release Date:** Dec 16, 2025 **|** **Release Train:** stable
 
 ⏫ **Upgrade From (AIO):** 1.2.112, 1.1.69, 1.1.59
 
