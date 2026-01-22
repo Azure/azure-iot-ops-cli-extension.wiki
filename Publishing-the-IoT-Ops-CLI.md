@@ -8,7 +8,7 @@ Ensure target release branch is up to date with expected payload. Note the commi
 
 ![image](https://github.com/user-attachments/assets/91933b62-1f60-4f1c-82cd-e6a31cb4096a)
 
-You can compare against the last [released tag](https://github.com/Azure/azure-iot-ops-cli-extension/compare/v2.1.0...v2.2.0) to see what changed, but yes — we normally release from **dev**.
+You can compare against the last [released tag](https://github.com/Azure/azure-iot-ops-cli-extension/compare/v2.2.0...dev) to see what changed, but yes — we normally release from **dev**.
 
 ## Produce Secure Build
 
