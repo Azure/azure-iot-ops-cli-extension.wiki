@@ -62,20 +62,14 @@ To enable this version to be picked up with `az extension add --name azure-iot-o
 
 ### Steps to Generate index.json Automatically 
 
-* Clone the Azure CLI extensions repo(azure-cli-extensions) and navigate into it 
-
-* Create and activate a virtual environment 
-
-* Install azdev using `pip install azdev` 
-
-* Set up the repo as your extensions workspace 
-
-* azdev setup -c EDGE -r . (this will setup the current repo as your 'extensions' repo) 
-
-* (if you already set up azure-cli locally, use ` azdev setup -c ../azure-cli`  instead) 
-
-* Run the index update command `azdev extension update-index [link_to_whl_from_github]` 
-
+- Fork the Azure CLI extensions repo(azure-cli-extensions)
+- Clone the Azure CLI extensions repo(azure-cli-extensions) and navigate into it 
+- Create and activate a virtual environment or use your existing one.
+- Install azdev using `pip install azdev` 
+- Set up the repo as your extensions workspace: `azdev setup -c EDGE -r .` (this will setup the current repo as your 'extensions' repo). (if you already set up azure-cli locally, use ` azdev setup -c ../azure-cli`  instead) 
+- Run the index update command `azdev extension update-index [link_to_whl_from_github]`, for example: `azdev extension update-index https://github.com/Azure/azure-iot-ops-cli-extension/releases/download/v2.2.0/azure_iot_ops-2.2.0-py3-none-any.whl`
+- Commit and push the change to your fork repo. 
+- Create a pull request against the main repository. Ping the repository owner for approval (contact details shared within the team)
 
 ## Q&A
 
