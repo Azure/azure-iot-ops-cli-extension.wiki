@@ -8,7 +8,7 @@ Ensure target release branch is up to date with expected payload. Note the commi
 
 ![image](https://github.com/user-attachments/assets/91933b62-1f60-4f1c-82cd-e6a31cb4096a)
 
-You can compare against the last released tag to see what changed, but yes — we normally release from **dev**.
+You can compare against the last [released tag](https://github.com/Azure/azure-iot-ops-cli-extension/compare/v2.1.0...v2.2.0) to see what changed, but yes — we normally release from **dev**.
 
 ## Produce Secure Build
 
@@ -48,10 +48,9 @@ If the prior steps check out, it is time to publish. Traverse to the draft relea
 
 ![image](https://github.com/user-attachments/assets/c8076676-219e-489f-881b-6bed3316e0c5)
 
-You can edit the draft to publish once the draft has been tested (the top right button), the release notes are finalized, and everything is ready to go out the door.
+You can edit the draft to publish once the draft has been tested (the pencil button on the top right), the release notes are finalized, and everything is ready to go out the door.
 
-<img width="390" height="207" alt="image" src="https://github.com/user-attachments/assets/f540c89b-c636-4b96-8cbf-3e6297d78593" />
-
+![image](https://github.com/user-attachments/assets/f540c89b-c636-4b96-8cbf-3e6297d78593)
 
 ## Update the extension index
 
