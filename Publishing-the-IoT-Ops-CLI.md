@@ -8,6 +8,8 @@ Ensure target release branch is up to date with expected payload. Note the commi
 
 ![image](https://github.com/user-attachments/assets/91933b62-1f60-4f1c-82cd-e6a31cb4096a)
 
+You can compare against the last released tag to see what changed, but yes — we normally release from **dev**.
+
 ## Produce Secure Build
 
 Use the `Build and Publish Release` workflow to produce and stage a secure build and exercise min quality gates (linters, unit tests, command table eval). Choose where the build gets staged. Make sure the correct branch for the release is selected.
@@ -45,6 +47,11 @@ Download the draft build, install and use to exercise a range of scenarios via C
 If the prior steps check out, it is time to publish. Traverse to the draft release. Validate the tag that will be used to make the release is correct. Ensure release notes are captured, making any adjustments as necessary. This project uses [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) combined with the GitHub release note generation feature.
 
 ![image](https://github.com/user-attachments/assets/c8076676-219e-489f-881b-6bed3316e0c5)
+
+You can edit the draft to publish once the draft has been tested (the top right button), the release notes are finalized, and everything is ready to go out the door.
+
+<img width="390" height="207" alt="image" src="https://github.com/user-attachments/assets/f540c89b-c636-4b96-8cbf-3e6297d78593" />
+
 
 ## Update the extension index
 
