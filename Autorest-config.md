@@ -26,6 +26,15 @@ Run the following command from the same directory:
 autorest --use=@autorest/python@6.32.3 --use=@autorest/modelerfour@4.27.2 --version=3.10.8
 ```
 
+### Directives
+
+Use directives to customize the generated client output. Moving forward, for auxiliary integrations, we should keep the operation groups relevant for our objectives, trimming total package size.
+
+```
+directive:
+  - remove-operation-match: /^(?!(Namespaces|ClientGroups|PermissionBindings|TopicSpaces)_).*/
+```
+
 ### Historical References
 
 ```bash
