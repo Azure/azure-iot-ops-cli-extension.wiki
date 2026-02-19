@@ -23,7 +23,7 @@ Run the following command from the same directory:
 
 ```bash
 # With respect to Azure CLI >= 2.70.0, azure.mgmt.core >= 1.3.2, azure.core >= 1.31.0
-autorest --use=@autorest/python@6.29.0 --use=@autorest/modelerfour@4.27.2 --version=3.10.8
+autorest --use=@autorest/python@6.32.3 --use=@autorest/modelerfour@4.27.2 --version=3.10.8
 ```
 
 ### Historical References
