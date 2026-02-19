@@ -35,6 +35,9 @@ directive:
   - remove-operation-match: /^(?!(Namespaces|ClientGroups|PermissionBindings|TopicSpaces)_).*/
 ```
 
+More directive examples available here:
+https://github.com/Azure/autorest/blob/main/docs/generate/built-in-directives.md
+
 ### Historical References
 
 ```bash
