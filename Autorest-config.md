@@ -1,5 +1,5 @@
 ```bash
-npm install -g autorest@3.7.2
+npm install -g autorest@3.10.3
 ```
 
 Navigate to the location of the readme.md file for the respective swagger. 
