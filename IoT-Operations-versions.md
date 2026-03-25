@@ -81,13 +81,13 @@ az extension show --name azure-iot-ops
 **Core Components**
 | Component | Version |
 |-----------|---------|
-| Mqtt Broker | 1.3.11 |
-| Data Flows | 1.3.15 |
-| Connectors | 1.2.88 |
-| Akri | 1.0.22 |
-| Schema Registry | 1.3.4 |
-| Device Registry | 1.2.0 |
-| AIO Observability | 0.2.31 |
+| Mqtt Broker | 1.4.2 |
+| Data Flows | 1.4.6 |
+| Connectors | 1.3.4 |
+| Akri | 1.1.6 |
+| Schema Registry | 1.3.7 |
+| Device Registry | 1.2.1 |
+| AIO Observability | 0.2.34 |
 
 **Dependency Extensions**
 | Extension | Version | Train |
