@@ -22,6 +22,7 @@ az extension show --name azure-iot-ops
 
 | Target AIO Version | Latest CLI Version |
 |-------------------|------------------------|
+| 1.3.x | 2.4.0 |
 | 1.2.x | 2.3.0 |
 | 1.1.x | 1.7.1 |
 | 1.0.x | 1.3.0 |
@@ -30,12 +31,19 @@ az extension show --name azure-iot-ops
 
 ## Version Matrix by AIO Release
 
-#### AIO 1.2.x Series
+#### AIO 1.3.x Series
 > Latest Series summary
 
 | Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|--------------|-------------|-------------|------------------------|
-| [2602](#2602) | 2025-02-12 | 1.2.189 | 1.2.154, 1.2.112, 1.1.69, 1.1.59 | 2.3.0 |
+| [2603](#2603) | 2026-03-23 | 1.3.38 | 1.2.189, 1.2.154, 1.2.112, 1.1.69, 1.1.59 | 2.4.0 |
+
+#### AIO 1.2.x Series
+> Series summary
+
+| Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
+|-----------------|--------------|-------------|-------------|------------------------|
+| [2602](#2602) | 2026-02-12 | 1.2.189 | 1.2.154, 1.2.112, 1.1.69, 1.1.59 | 2.3.0 |
 | [2512](#2512) | 2025-12-16 | 1.2.154 | 1.2.112, 1.1.69, 1.1.59 | 2.2.0, 2.1.0 |
 | [2510](#2510) GA | 2025-11-05 | 1.2.112 | 1.1.69, 1.1.59 | 2.0.1 |
 | [2509](#2509) preview | 2025-10-01 | 1.2.72 | ❌ | 2.0.0b3 (preview) |
