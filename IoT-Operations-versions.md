@@ -88,7 +88,7 @@ az extension show --name azure-iot-ops
 | Connectors | 1.3.9 |
 | Akri | 1.1.12 |
 | Schema Registry | 1.3.11 |
-| Device Registry | 1.1.12 |
+| Device Registry | 1.2.1 |
 | AIO Observability | 0.2.38 |
 
 **Dependency Extensions**
