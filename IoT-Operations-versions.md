@@ -22,6 +22,7 @@ az extension show --name azure-iot-ops
 
 | Target AIO Version | Latest CLI Version |
 |-------------------|------------------------|
+| 1.4.x | 2.8.0 |
 | 1.3.x | 2.7.0 |
 | 1.2.x | 2.3.0 |
 | 1.1.x | 1.7.1 |
@@ -31,8 +32,16 @@ az extension show --name azure-iot-ops
 
 ## Version Matrix by AIO Release
 
-#### AIO 1.3.x Series
+#### AIO 1.4.x Series
 > Latest Series summary
+
+> **Supported version window (N-2):** 1.4.x, 1.3.x, and 1.2.x. The 1.1.x series is no longer supported; older series remain listed below for historical reference. See [Azure IoT Operations versions, support, and licensing](https://learn.microsoft.com/azure/iot-operations/overview-support).
+
+| Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
+|-----------------|--------------|-------------|-------------|------------------------|
+| [2607](#2607) | 2026-07-27 | 1.4.41 | 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112 | 2.8.0 |
+
+#### AIO 1.3.x Series
 
 | Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|--------------|-------------|-------------|------------------------|
@@ -72,6 +81,37 @@ az extension show --name azure-iot-ops
 | [2411](#2411-GA) GA | 2024-11-13 | 1.0.9 | ❌ | 1.0.0 |
 
 ---
+
+## AIO 1.4.x
+
+### 2607
+
+**AIO Version:** 1.4.41 **|** **Release Date:** July 23, 2026 **|** **Release Train:** stable
+
+⏫ **Upgrade From (AIO):** 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112
+
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.5.2 |
+| Data Flows | 1.5.4 |
+| Connectors | 1.4.8 |
+| Akri | 1.2.1 |
+| Schema Registry | 1.3.17 |
+| Device Registry | 1.2.2 |
+| AIO Observability | 0.2.46 |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|---------|
+| Cert Manager | 0.14.0 | stable |
+| Key Vault Secret Store | 1.5.1 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 2.8.0 | July 23, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.8.0) |
 
 ## AIO 1.3.x
 
