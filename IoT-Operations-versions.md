@@ -86,7 +86,7 @@ az extension show --name azure-iot-ops
 
 ## AIO 1.4.x
 
-### 2607
+### [2607](https://github.com/Azure/azure-iot-operations/releases/tag/v1.4.41)
 
 **AIO Version:** 1.4.41 **|** **Release Date:** July 23, 2026 **|** **Release Train:** stable
 
