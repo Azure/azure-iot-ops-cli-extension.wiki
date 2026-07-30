@@ -37,9 +37,11 @@ az extension show --name azure-iot-ops
 
 > **Supported version window (N-2):** 1.4.x, 1.3.x, and 1.2.x. The 1.1.x series is no longer supported; older series remain listed below for historical reference. See [Azure IoT Operations versions, support, and licensing](https://learn.microsoft.com/azure/iot-operations/overview-support).
 
+> Install Compatibility: 64-bit Azure CLI installation is required.
+
 | Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|--------------|-------------|-------------|------------------------|
-| [2607](#2607) | 2026-07-27 | 1.4.41 | 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112 | 2.8.0 |
+| [2607](#2607) | 2026-07-23 | 1.4.41 | 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112 | 2.8.0 |
 
 #### AIO 1.3.x Series
 
