@@ -22,7 +22,7 @@ az extension show --name azure-iot-ops
 
 | Target AIO Version | Latest CLI Version |
 |-------------------|------------------------|
-| 1.4.x | 2.8.0 |
+| 1.4.x | 2.10.0 |
 | 1.3.x | 2.7.0 |
 | 1.2.x | 2.3.0 |
 | 1.1.x | 1.7.1 |
@@ -41,7 +41,8 @@ az extension show --name azure-iot-ops
 
 | Release Moniker | Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|--------------|-------------|-------------|------------------------|
-| [2608](#2608) | 2026-08-20 | 1.4.73 | 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112 | 2.9.0 |
+| [2609](#2609) | 2026-09-25 | 1.4.112 | 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112 | 2.10.0 |
+| [2608](#2608) | 2026-08-20 | 1.4.73 | 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112 | 2.9.0 |
 | [2607](#2607) | 2026-07-23 | 1.4.41 | 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112 | 2.8.0 |
 
 #### AIO 1.3.x Series
@@ -86,6 +87,34 @@ az extension show --name azure-iot-ops
 ---
 
 ## AIO 1.4.x
+
+### [2609](https://github.com/Azure/azure-iot-operations/releases/tag/v1.4.112)
+
+**AIO Version:** 1.4.112 **|** **Release Date:** September 25, 2026 **|** **Release Train:** stable
+
+⏫ **Upgrade From (AIO):** 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38, 1.2.189, 1.2.154, 1.2.112
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.5.5 |
+| Data Flows | 1.5.6 |
+| Connectors | 1.4.14 |
+| Akri | 1.2.2 |
+| Schema Registry | 1.3.20 |
+| Device Registry | 1.2.2 |
+| AIO Observability | 0.2.49 |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|-------|
+| Cert Manager | 1.1.2 | stable |
+| Key Vault Secret Store | 1.5.3 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 2.10.0 | September 25, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.10.0) |
 
 ### [2608](https://github.com/Azure/azure-iot-operations/releases/tag/v1.4.73)
 
