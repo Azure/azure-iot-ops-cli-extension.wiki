@@ -22,6 +22,8 @@ az extension show --name azure-iot-ops
 
 | Target AIO Version | Latest CLI Version |
 |-------------------|------------------------|
+| 1.6.x (public preview) | 2.11.0 |
+| 1.5.x | 2.11.0 |
 | 1.4.x | 2.10.0 |
 | 1.3.x | 2.7.0 |
 | 1.2.x | 2.3.0 |
@@ -32,10 +34,29 @@ az extension show --name azure-iot-ops
 
 ## Version Matrix by AIO Release
 
-#### AIO 1.4.x Series
-> Latest Series summary
+#### AIO 1.6.x Series (Public Preview)
+> Latest public preview series
 
-> **Supported version window (N-2):** 1.4.x, 1.3.x, and 1.2.x. The 1.1.x series is no longer supported; older series remain listed below for historical reference. See [Azure IoT Operations versions, support, and licensing](https://learn.microsoft.com/azure/iot-operations/overview-support).
+| Release Moniker | CLI Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
+|-----------------|------------------|-------------|--------------------|-------------------------|
+| [prev2610](#prev2610-public-preview) preview | 2026-10-22 | 1.6.0-preview.57 | N/A | 2.11.0 |
+
+> N/A indicates that no source upgrade versions are documented for this public preview entry.
+
+#### AIO 1.5.x Series
+> Latest GA series
+
+> **Supported version window (N-2):** 1.5.x, 1.4.x, and 1.3.x. The 1.2.x series is outside this window; older series remain listed below for historical reference. See [Azure IoT Operations versions, support, and licensing](https://learn.microsoft.com/azure/iot-operations/overview-support).
+
+> Install Compatibility: 64-bit Azure CLI installation is required.
+
+| Release Moniker | CLI Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
+|-----------------|------------------|-------------|--------------------|-------------------------|
+| [2610](#2610) GA | 2026-10-22 | 1.5.41 | 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38 | 2.11.0 |
+
+> The GA source-version list reflects published patches in the preceding two minor series. Individual upgrade paths require release qualification.
+
+#### AIO 1.4.x Series
 
 > Install Compatibility: 64-bit Azure CLI installation is required.
 
@@ -85,6 +106,70 @@ az extension show --name azure-iot-ops
 | [2411](#2411-GA) GA | 2024-11-13 | 1.0.9 | ❌ | 1.0.0 |
 
 ---
+
+## AIO 1.6.x (Public Preview)
+
+### [prev2610](https://github.com/Azure/azure-iot-operations/releases/tag/v1.6.0-preview.57) Public Preview
+
+**AIO Version:** 1.6.0-preview.57 **|** **CLI Release Date:** October 22, 2026 **|** **Release Train:** preview
+
+**Upgrade From (AIO):** N/A — no source upgrade versions documented for this public preview entry.
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.6.3 |
+| Data Flows | 1.7.2 |
+| Connectors | 1.5.19 |
+| Akri | 1.4.0-preview.8 |
+| Schema Registry | 0.1.3 |
+| Device Registry | 1.2.2 |
+| AIO Observability | 0.2.54 |
+
+> The preview Schema Registry component uses the `aio-edge-registry` Helm chart.
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|-------|
+| Cert Manager | 1.2.1 | stable |
+| Key Vault Secret Store | 1.6.0 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 2.11.0 | October 22, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.0); select the preview runtime with `az iot ops create --use-preview`. |
+
+## AIO 1.5.x
+
+### [2610](https://github.com/Azure/azure-iot-operations/releases/tag/v1.5.41)
+
+**AIO Version:** 1.5.41 **|** **CLI Release Date:** October 22, 2026 **|** **Release Train:** stable
+
+**Upgrade From (AIO):** 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38
+
+> These are published patches in the preceding two minor series. Individual upgrade paths require release qualification.
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.6.3 |
+| Data Flows | 1.6.4 |
+| Connectors | 1.5.19 |
+| Akri | 1.3.1 |
+| Schema Registry | 1.3.22 |
+| Device Registry | 1.2.2 |
+| AIO Observability | 0.2.53 |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|-------|
+| Cert Manager | 1.2.1 | stable |
+| Key Vault Secret Store | 1.6.0 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 2.11.0 | October 22, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.0); default GA runtime. |
 
 ## AIO 1.4.x
 
