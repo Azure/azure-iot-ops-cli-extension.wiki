@@ -22,8 +22,8 @@ az extension show --name azure-iot-ops
 
 | Target AIO Version | Latest CLI Version |
 |-------------------|------------------------|
-| 1.6.x (public preview) | 2.11.0 |
-| 1.5.x | 2.11.0 |
+| 1.6.x (public preview) | 2.11.2 |
+| 1.5.x                 | 2.11.2 |
 | 1.4.x | 2.10.0 |
 | 1.3.x | 2.7.0 |
 | 1.2.x | 2.3.0 |
@@ -39,7 +39,7 @@ az extension show --name azure-iot-ops
 
 | Release Moniker | CLI Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|------------------|-------------|--------------------|-------------------------|
-| [prev2610](#prev2610-public-preview) preview | 2026-10-22 | 1.6.0-preview.57 | N/A | 2.11.0 |
+| [prev2610](#prev2610-public-preview) preview | 2026-11-07 | 1.6.0-preview.60 | N/A | 2.11.2 |
 
 > N/A indicates that no source upgrade versions are documented for this public preview entry.
 
@@ -52,7 +52,7 @@ az extension show --name azure-iot-ops
 
 | Release Moniker | CLI Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|------------------|-------------|--------------------|-------------------------|
-| [2610](#2610) GA | 2026-10-22 | 1.5.41 | 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38 | 2.11.0 |
+| [2610](#2610) GA | 2026-11-07 | 1.5.45 | 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38 | 2.11.2 |
 
 > The GA source-version list reflects published patches in the preceding two minor series. Individual upgrade paths require release qualification.
 
@@ -109,9 +109,9 @@ az extension show --name azure-iot-ops
 
 ## AIO 1.6.x (Public Preview)
 
-### [prev2610](https://github.com/Azure/azure-iot-operations/releases/tag/v1.6.0-preview.57) Public Preview
+### [prev2610](https://github.com/Azure/azure-iot-operations/releases/tag/v1.6.0-preview.60) Public Preview
 
-**AIO Version:** 1.6.0-preview.57 **|** **CLI Release Date:** October 22, 2026 **|** **Release Train:** preview
+**AIO Version:** 1.6.0-preview.60 **|** **CLI Release Date:** November 7, 2026 **|** **Release Train:** preview
 
 **Upgrade From (AIO):** N/A — no source upgrade versions documented for this public preview entry.
 
@@ -120,7 +120,7 @@ az extension show --name azure-iot-ops
 |-----------|---------|
 | Mqtt Broker | 1.6.3 |
 | Data Flows | 1.7.2 |
-| Connectors | 1.5.19 |
+| Connectors | 1.5.22 |
 | Akri | 1.4.0-preview.8 |
 | Schema Registry | 0.1.3 |
 | Device Registry | 1.2.2 |
@@ -131,19 +131,20 @@ az extension show --name azure-iot-ops
 **Dependency Extensions**
 | Extension | Version | Train |
 |-----------|---------|-------|
-| Cert Manager | 1.2.1 | stable |
-| Key Vault Secret Store | 1.6.0 | stable |
+| Cert Manager | 1.2.3 | stable |
+| Key Vault Secret Store | 1.6.1 | stable |
 
+**Compatible CLI Versions**
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 2.11.0 | October 22, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.0); select the preview runtime with `az iot ops create --use-preview`. |
+| 2.11.2 | November 7, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.2); select the preview runtime with `az iot ops create --use-preview`. |
 
 ## AIO 1.5.x
 
-### [2610](https://github.com/Azure/azure-iot-operations/releases/tag/v1.5.41)
+### [2610](https://github.com/Azure/azure-iot-operations/releases/tag/v1.5.45)
 
-**AIO Version:** 1.5.41 **|** **CLI Release Date:** October 22, 2026 **|** **Release Train:** stable
+**AIO Version:** 1.5.45 **|** **CLI Release Date:** November 7, 2026 **|** **Release Train:** stable
 
 **Upgrade From (AIO):** 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38
 
@@ -154,7 +155,7 @@ az extension show --name azure-iot-ops
 |-----------|---------|
 | Mqtt Broker | 1.6.3 |
 | Data Flows | 1.6.4 |
-| Connectors | 1.5.19 |
+| Connectors | 1.5.22 |
 | Akri | 1.3.1 |
 | Schema Registry | 1.3.22 |
 | Device Registry | 1.2.2 |
@@ -163,13 +164,13 @@ az extension show --name azure-iot-ops
 **Dependency Extensions**
 | Extension | Version | Train |
 |-----------|---------|-------|
-| Cert Manager | 1.2.1 | stable |
-| Key Vault Secret Store | 1.6.0 | stable |
+| Cert Manager | 1.2.3 | stable |
+| Key Vault Secret Store | 1.6.1 | stable |
 
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 2.11.0 | October 22, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.0); default GA runtime. |
+| 2.11.2 | November 7, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.2); default GA runtime. |
 
 ## AIO 1.4.x
 
