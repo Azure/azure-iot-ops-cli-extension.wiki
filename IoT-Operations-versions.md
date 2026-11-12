@@ -24,7 +24,6 @@ az extension show --name azure-iot-ops
 |-------------------|------------------------|
 | 1.6.x (public preview) | 2.11.2 |
 | 1.5.x                 | 2.11.2 |
-| 1.5.x (Azure Government public preview) | 2.11.2 |
 | 1.4.x | 2.10.0 |
 | 1.3.x | 2.7.0 |
 | 1.2.x | 2.3.0 |
