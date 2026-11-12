@@ -24,6 +24,7 @@ az extension show --name azure-iot-ops
 |-------------------|------------------------|
 | 1.6.x (public preview) | 2.11.2 |
 | 1.5.x                 | 2.11.2 |
+| 1.5.x (Azure Government public preview) | 2.11.2 |
 | 1.4.x | 2.10.0 |
 | 1.3.x | 2.7.0 |
 | 1.2.x | 2.3.0 |
@@ -53,8 +54,11 @@ az extension show --name azure-iot-ops
 | Release Moniker | CLI Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|------------------|-------------|--------------------|-------------------------|
 | [2610](#2610) GA | 2026-11-07 | 1.5.45 | 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38 | 2.11.2 |
+| [2610](#2610) Azure Government (Fairfax) public preview | 2026-11-07 | 1.5.46 | N/A | 2.11.2 |
 
-> The GA source-version list reflects published patches in the preceding two minor series. Individual upgrade paths require release qualification.
+> Azure Government (Fairfax) uses AIO **1.5.46**, available in public preview in US Gov Virginia. Public Azure GA uses **1.5.45**. See [Azure Government release notes](https://github.com/Azure/azure-iot-operations/releases/tag/v1.5.45#azure-government-public-preview).
+
+> The Public Azure GA source-version list reflects published patches in the preceding two minor series. Individual upgrade paths require release qualification. Azure Government upgrade paths are not documented in this table.
 
 #### AIO 1.4.x Series
 
@@ -135,7 +139,6 @@ az extension show --name azure-iot-ops
 | Key Vault Secret Store | 1.6.1 | stable |
 
 **Compatible CLI Versions**
-**Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
 | 2.11.2 | November 7, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.2); select the preview runtime with `az iot ops create --use-preview`. |
@@ -149,6 +152,11 @@ az extension show --name azure-iot-ops
 **Upgrade From (AIO):** 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38
 
 > These are published patches in the preceding two minor series. Individual upgrade paths require release qualification.
+
+**Azure Government (Fairfax) Version:** 1.5.46 **|** **Availability:** Public Preview **|** **Release Train:** stable
+
+> Azure Government uses AIO 1.5.46 in US Gov Virginia. The CLI automatically selects this version when deploying to Azure Government. This is separate from the Public Azure preview runtime selected with `--use-preview`. See [Azure Government release notes](https://github.com/Azure/azure-iot-operations/releases/tag/v1.5.45#azure-government-public-preview).
+
 
 **Core Components**
 | Component | Version |
@@ -170,7 +178,7 @@ az extension show --name azure-iot-ops
 **Compatible CLI Versions**
 | CLI Version | Release Date | Notes |
 |-------------|--------------|-------|
-| 2.11.2 | November 7, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.2); default GA runtime. |
+| 2.11.2 | November 7, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.2); Public Azure GA: 1.5.45; Azure Government (Fairfax) public preview: 1.5.46. |
 
 ## AIO 1.4.x
 
