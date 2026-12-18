@@ -22,6 +22,8 @@ az extension show --name azure-iot-ops
 
 | Target AIO Version | Latest CLI Version |
 |-------------------|------------------------|
+| 1.6.x (public preview) | 2.12.0 |
+| 1.5.x                  | 2.12.0 |
 | 1.6.x (public preview) | 2.11.2 |
 | 1.5.x                 | 2.11.2 |
 | 1.4.x | 2.10.0 |
@@ -39,9 +41,10 @@ az extension show --name azure-iot-ops
 
 | Release Moniker | CLI Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|------------------|-------------|--------------------|-------------------------|
+| [prev2612](#prev2612-public-preview) preview | 2026-12-14 | 1.6.0-preview.115 | 1.6.0-preview.60 | 2.12.0 |
 | [prev2610](#prev2610-public-preview) preview | 2026-11-07 | 1.6.0-preview.60 | N/A | 2.11.2 |
 
-> N/A indicates that no source upgrade versions are documented for this public preview entry.
+> Upgrading from 1.6.0-preview.60 to the latest version has a restriction: MCP must be disabled before upgrading. See the details here: [Preview AIO upgrade restriction](https://github.com/Azure/azure-iot-operations/releases#release-v1.6.0-preview.115)
 
 #### AIO 1.5.x Series
 > Latest GA series
@@ -52,12 +55,12 @@ az extension show --name azure-iot-ops
 
 | Release Moniker | CLI Release Date | AIO Version | Upgrade From (AIO) | Compatible CLI Versions |
 |-----------------|------------------|-------------|--------------------|-------------------------|
+| [2612](#2612) GA | 2026-12-14 | 1.5.87 | 1.5.45, 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38 | 2.12.0 |
+| [2612](#2612) Azure Government (Fairfax) public preview | 2026-12-14 | 1.5.87 | 1.5.46 | 2.12.0 |
 | [2610](#2610) GA | 2026-11-07 | 1.5.45 | 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38 | 2.11.2 |
 | [2610](#2610) Azure Government (Fairfax) public preview | 2026-11-07 | 1.5.46 | N/A | 2.11.2 |
 
-> Azure Government (Fairfax) uses AIO **1.5.46**, available in public preview in US Gov Virginia. Public Azure GA uses **1.5.45**. See [Azure Government release notes](https://github.com/Azure/azure-iot-operations/releases/tag/v1.5.45#azure-government-public-preview).
-
-> The Public Azure GA source-version list reflects published patches in the preceding two minor series. Individual upgrade paths require release qualification. Azure Government upgrade paths are not documented in this table.
+> The Public Azure GA source-version list reflects published patches in the preceding two minor series. Individual upgrade paths require release qualification.
 
 #### AIO 1.4.x Series
 
@@ -112,6 +115,36 @@ az extension show --name azure-iot-ops
 
 ## AIO 1.6.x (Public Preview)
 
+### [prev2612](https://github.com/Azure/azure-iot-operations/releases/tag/v1.6.0-preview.115) Public Preview
+
+**AIO Version:** 1.6.0-preview.115 **|** **CLI Release Date:** 2026-12-14 **|** **Release Train:** preview
+
+**Upgrade From (AIO):** 1.6.0-preview.60
+> When upgrading from v1.6.0-preview.60 with the earlier MCP deployment enabled, disable MCP before upgrading and re-enable it after the upgrade completes. See the [2612 preview upgrade considerations](https://github.com/Azure/azure-iot-operations/releases/tag/v1.6.0-preview.115).
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.7.2 |
+| Data Flows | 1.7.5 |
+| Connectors | 1.6.1-preview.4 |
+| Akri | 1.4.0-preview.10 |
+| Schema Registry | 0.2.0 |
+| Device Registry | 1.2.8 |
+| AIO Observability | 0.2.57 |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|-------|
+| Cert Manager | 1.3.0 | stable |
+| Key Vault Secret Store | 1.7.1 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 2.12.0 | 2026-12-14  | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.12.0); select the preview runtime with `az iot ops create --use-preview`. |
+
+
 ### [prev2610](https://github.com/Azure/azure-iot-operations/releases/tag/v1.6.0-preview.60) Public Preview
 
 **AIO Version:** 1.6.0-preview.60 **|** **CLI Release Date:** November 7, 2026 **|** **Release Train:** preview
@@ -143,6 +176,39 @@ az extension show --name azure-iot-ops
 | 2.11.2 | November 7, 2026 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.11.2); select the preview runtime with `az iot ops create --use-preview`. |
 
 ## AIO 1.5.x
+
+### [2612](https://github.com/Azure/azure-iot-operations/releases/tag/v1.5.87)
+**Public GA AIO Version:** 1.5.87 **|** **CLI Release Date:** 2026-12-14 **|** **Release Train:** stable
+
+**Public GA AIO Upgrade From (AIO):** 1.5.45, 1.4.112, 1.4.73, 1.4.41, 1.3.137, 1.3.105, 1.3.70, 1.3.38
+
+**Azure Government (Fairfax) AIO Version:** 1.5.87 **|** **Availability:** Public Preview **|** **Release Train:** stable
+
+**Fairfax Upgrade From (AIO):** 1.5.46
+
+> Azure Government (Fairfax): CLI 2.12.0 also selects AIO 1.5.87 on the stable train in Azure Government, using the shared GA instance template. This is separate from the Public Azure preview runtime selected with `--use-preview`.
+
+**Core Components**
+| Component | Version |
+|-----------|---------|
+| Mqtt Broker | 1.6.5 |
+| Data Flows | 1.6.9 |
+| Connectors | 1.5.104 |
+| Akri | 1.3.3 |
+| Schema Registry | 1.3.27 |
+| Device Registry | 1.2.8 |
+| AIO Observability | 0.2.57 |
+
+**Dependency Extensions**
+| Extension | Version | Train |
+|-----------|---------|-------|
+| Cert Manager | 1.3.0 | stable |
+| Key Vault Secret Store | 1.7.1 | stable |
+
+**Compatible CLI Versions**
+| CLI Version | Release Date | Notes |
+|-------------|--------------|-------|
+| 2.12.0 | 2026-12-14 | [Release](https://github.com/Azure/azure-iot-ops-cli-extension/releases/tag/v2.12.0) |
 
 ### [2610](https://github.com/Azure/azure-iot-operations/releases/tag/v1.5.45)
 
